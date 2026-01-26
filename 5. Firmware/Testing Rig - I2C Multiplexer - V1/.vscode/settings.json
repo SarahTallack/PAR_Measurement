@@ -1,0 +1,15 @@
+{
+  "files.associations": {
+    "dma.h": "c",
+    "main.h": "c",
+    "waveshare_as7341.h": "c",
+    "stdio.h": "c",
+    "stdbool.h": "c",
+    "as7341.h": "c",
+    "sh1106.h": "c",
+    "fonts.h": "c",
+    "stm32l4xx_hal.h": "c",
+    "tca9548a.h": "c",
+    "string.h": "c"
+  }
+}

@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../Software/AS7265x Firmware"
+		},
+		{
+			"path": "../User Interface"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"stm32l4xx_hal.h": "c",
+			"tca9548apwr.h": "c"
+		}
+	}
+}

@@ -1,0 +1,8 @@
+../Core/Src/VEML6040.c:5:17:VEML6040_Read	40	static
+../Core/Src/VEML6040.c:11:6:VEML6040_Init	16	static
+../Core/Src/VEML6040.c:15:6:VEML6040_SetConfiguration	32	static
+../Core/Src/VEML6040.c:20:10:VEML6040_GetRed	16	static
+../Core/Src/VEML6040.c:24:10:VEML6040_GetGreen	16	static
+../Core/Src/VEML6040.c:28:10:VEML6040_GetBlue	16	static
+../Core/Src/VEML6040.c:32:10:VEML6040_GetWhite	16	static
+../Core/Src/VEML6040.c:36:7:VEML_GetData	24	static
