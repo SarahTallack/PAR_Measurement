@@ -1,0 +1,7 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+C1,0603,1,100nF,C14663
+J1,PinHeader_1x04_P2.54mm_Vertical,1,Conn_01x04_Pin,
+J2,PinHeader_1x02_P2.54mm_Vertical,1,Conn_01x02_Pin,
+"R1, R2",0603,2,4.7k,C23162
+R3,0603,1,10k,C22859
+U1,AMS_OLGA-8_2x3.1mm_P0.8mm,1,AS7343xDLG,C19085986

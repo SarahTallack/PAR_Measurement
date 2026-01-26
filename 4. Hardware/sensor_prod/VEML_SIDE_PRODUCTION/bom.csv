@@ -1,0 +1,5 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+C1,0603,1,100nF,C14663
+C2,0603,1,4.7u,C19666
+"R1, R2",0603,2,4.7k,C23162
+U1,OPLGA4 SV (side view),1,VEML3328SL,C509074
