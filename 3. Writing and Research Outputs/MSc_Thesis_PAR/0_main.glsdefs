@@ -1,0 +1,476 @@
+\glsdefs@newdocentry{ecsa}%
+{%
+name={\acronymfont {\glsentryshort {ecsa}}},%
+sort={ECSA},%
+type={main},%
+first={ECSA},%
+firstplural={ECSAs},%
+text={ECSA},%
+plural={ECSAs},%
+description={Engineering Council of South Africa},%
+descriptionplural={Engineering Council of South Africa},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Engineering Council of South Africa},%
+longplural={Engineering Council of South Africas},%
+short={ECSA},%
+shortplural={ECSAs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{ga}%
+{%
+name={\acronymfont {\glsentryshort {ga}}},%
+sort={GAs},%
+type={main},%
+first={GAs},%
+firstplural={GAss},%
+text={GAs},%
+plural={GAss},%
+description={Graduate Attributes},%
+descriptionplural={Graduate Attributes},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Graduate Attributes},%
+longplural={Graduate Attributess},%
+short={GAs},%
+shortplural={GAss},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{so}%
+{%
+name={\acronymfont {\glsentryshort {so}}},%
+sort={SO},%
+type={main},%
+first={SO},%
+firstplural={SOs},%
+text={SO},%
+plural={SOs},%
+description={Southern Ocean},%
+descriptionplural={Southern Ocean},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Southern Ocean},%
+longplural={Southern Oceans},%
+short={SO},%
+shortplural={SOs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{miz}%
+{%
+name={\acronymfont {\glsentryshort {miz}}},%
+sort={MIZ},%
+type={main},%
+first={MIZ},%
+firstplural={MIZs},%
+text={MIZ},%
+plural={MIZs},%
+description={Marginal Ice Zone},%
+descriptionplural={Marginal Ice Zone},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Marginal Ice Zone},%
+longplural={Marginal Ice Zones},%
+short={MIZ},%
+shortplural={MIZs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{acc}%
+{%
+name={\acronymfont {\glsentryshort {acc}}},%
+sort={ACC},%
+type={main},%
+first={ACC},%
+firstplural={ACCs},%
+text={ACC},%
+plural={ACCs},%
+description={Antarctic Circumpolar Current},%
+descriptionplural={Antarctic Circumpolar Current},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Antarctic Circumpolar Current},%
+longplural={Antarctic Circumpolar Currents},%
+short={ACC},%
+shortplural={ACCs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{par}%
+{%
+name={\acronymfont {\glsentryshort {par}}},%
+sort={PAR},%
+type={main},%
+first={PAR},%
+firstplural={PARs},%
+text={PAR},%
+plural={PARs},%
+description={Photosynthetically Active Radiation},%
+descriptionplural={Photosynthetically Active Radiation},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Photosynthetically Active Radiation},%
+longplural={Photosynthetically Active Radiations},%
+short={PAR},%
+shortplural={PARs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{SIE}%
+{%
+name={\acronymfont {\glsentryshort {SIE}}},%
+sort={SIE},%
+type={main},%
+first={SIE},%
+firstplural={SIEs},%
+text={SIE},%
+plural={SIEs},%
+description={Sea Ice Extent},%
+descriptionplural={Sea Ice Extent},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Sea Ice Extent},%
+longplural={Sea Ice Extents},%
+short={SIE},%
+shortplural={SIEs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{rgb}%
+{%
+name={\acronymfont {\glsentryshort {rgb}}},%
+sort={RGB},%
+type={main},%
+first={RGB},%
+firstplural={RGBs},%
+text={RGB},%
+plural={RGBs},%
+description={Red Green Blue},%
+descriptionplural={Red Green Blue},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Red Green Blue},%
+longplural={Red Green Blues},%
+short={RGB},%
+shortplural={RGBs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{led}%
+{%
+name={\acronymfont {\glsentryshort {led}}},%
+sort={LED},%
+type={main},%
+first={LED},%
+firstplural={LEDs},%
+text={LED},%
+plural={LEDs},%
+description={Light Emitting Diode},%
+descriptionplural={Light Emitting Diode},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Light Emitting Diode},%
+longplural={Light Emitting Diodes},%
+short={LED},%
+shortplural={LEDs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{pcb}%
+{%
+name={\acronymfont {\glsentryshort {pcb}}},%
+sort={PCB},%
+type={main},%
+first={PCB},%
+firstplural={PCBs},%
+text={PCB},%
+plural={PCBs},%
+description={Printed Circuit Board},%
+descriptionplural={Printed Circuit Board},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Printed Circuit Board},%
+longplural={Printed Circuit Boards},%
+short={PCB},%
+shortplural={PCBs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{frazil}%
+{%
+name={frazil ice},%
+sort={frazil ice},%
+type={main},%
+first={frazil ice},%
+firstplural={frazil ices},%
+text={frazil ice},%
+plural={frazil ices},%
+description={ a collection of loose, randomly oriented ice crystals},%
+descriptionplural={ a collection of loose, randomly oriented ice crystals},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={},%
+longplural={},%
+short={},%
+shortplural={},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{anthro}%
+{%
+name={anthropogenic},%
+sort={anthropogenic},%
+type={main},%
+first={anthropogenic},%
+firstplural={anthropogenics},%
+text={anthropogenic},%
+plural={anthropogenics},%
+description={ originating from human activity},%
+descriptionplural={ originating from human activity},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={},%
+longplural={},%
+short={},%
+shortplural={},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{sie}%
+{%
+name={sea ice extent},%
+sort={sea ice extent},%
+type={main},%
+first={sea ice extent},%
+firstplural={sea ice extents},%
+text={sea ice extent},%
+plural={sea ice extents},%
+description={ area of the ocean where at least 15\% of the surface is frozen \cite {sie}},%
+descriptionplural={ area of the ocean where at least 15\% of the surface is frozen \cite {sie}},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={},%
+longplural={},%
+short={},%
+shortplural={},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{microbial}%
+{%
+name={microbial},%
+sort={microbial},%
+type={main},%
+first={microbial},%
+firstplural={microbials},%
+text={microbial},%
+plural={microbials},%
+description={ relating to or a characteristic of a microorganism},%
+descriptionplural={ relating to or a characteristic of a microorganism},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={},%
+longplural={},%
+short={},%
+shortplural={},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{primary_production}%
+{%
+name={primary production},%
+sort={primary production},%
+type={main},%
+first={primary production},%
+firstplural={primary productions},%
+text={primary production},%
+plural={primary productions},%
+description={ conversion of energy to organic substances, i.e. photosynthesis},%
+descriptionplural={ conversion of energy to organic substances, i.e. photosynthesis},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={},%
+longplural={},%
+short={},%
+shortplural={},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{spectroradiometers}%
+{%
+name={spectroradiometers},%
+sort={spectroradiometers},%
+type={main},%
+first={spectroradiometers},%
+firstplural={spectroradiometerss},%
+text={spectroradiometers},%
+plural={spectroradiometerss},%
+description={ a light measurement device, able to measure both the wavelength and amplitude of light},%
+descriptionplural={ a light measurement device, able to measure both the wavelength and amplitude of light},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={},%
+longplural={},%
+short={},%
+shortplural={},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{pyranometers}%
+{%
+name={pyranometers},%
+sort={pyranometers},%
+type={main},%
+first={pyranometers},%
+firstplural={pyranometerss},%
+text={pyranometers},%
+plural={pyranometerss},%
+description={ device used for measuring solar irradiance on a planar surface},%
+descriptionplural={ device used for measuring solar irradiance on a planar surface},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={},%
+longplural={},%
+short={},%
+shortplural={},%
+counter={page},%
+parent={},%
+%
+}%
+

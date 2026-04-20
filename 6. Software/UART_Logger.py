@@ -111,7 +111,7 @@ def update_filename(*args):
     if save_directory.get():
         auto_filename = os.path.join(save_directory.get(), auto_filename)
 
-    filename_var.set(auto_filenam
+    filename_var.set(auto_filename)
 def choose_save_directory():
     """Let user pick a folder for log saving."""
     folder_selected = filedialog.askdirectory()
@@ -254,7 +254,8 @@ for idx, (text, var) in enumerate(zip(["Red", "Green", "Blue"], [r_var, g_var, b
 
 # Brightness as a dropdown 
 ttk.Label(control_frame, text="Brightness").grid(row=3, column=0, padx=5, pady=2)
-brightness_values = [i for i in range(0, 101, 10)]  # 0, 10, 20, ..., 100
+# brightness_values = [i for i in range(0, 101, 10)]  # 0, 10, 20, ..., 100
+brightness_values = [i for i in range(0, 11, 1)]
 brightness_combo = ttk.Combobox(
     control_frame, 
     textvariable=brightness_var, 

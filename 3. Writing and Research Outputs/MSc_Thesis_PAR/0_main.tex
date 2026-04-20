@@ -1,0 +1,262 @@
+%=====================================================================
+%	UCT-MARIS-ARU LaTeX THESIS TEMPLATE
+%---------------------------------------------------------------------
+%	Created by:		R.A. Verrinder
+%	Date Modified:	July 2025
+%---------------------------------------------------------------------
+%	Compile with:	pdfLaTeX
+%====================================================================
+% UCT thesis guidelines
+%---------------------------------------------------------------------
+% * The document should include:
+%		-	Title Page
+%		-	Abstract
+%		-	Acknowledgements
+%		-	Table of Contents
+%		-	List of Figures
+%		-	List of Tables
+%		-	Chapters
+%		-	Bibliography
+%		-	Appendices (if any)
+%=====================================================================
+%	Document properties:
+%---------------------------------------------------------------------
+%	Paper size:			A4
+%	Margins:			1.5 cm (top,bottom,left,right)
+%	Printing:			Double sided
+%	Base font size:		10pt
+%	Paragraph spacing:	10pt
+%	Paragraph indent:	0pt
+%=====================================================================
+\documentclass[a4paper,11pt,oneside]{book}
+%---------------------------------------------------------------------
+%	PACKAGES
+%---------------------------------------------------------------------
+%---------------------------------------------------------------------
+% BASIC DOCUMENT CONFIGURATION
+%---------------------------------------------------------------------
+\usepackage{subfiles}
+\usepackage[T1]{fontenc}              % Modern font encoding
+\usepackage[british]{babel}             % British English formatting
+\usepackage{setspace}                 % Line spacing commands
+\PassOptionsToPackage{dvipsnames,table,xcdraw}{xcolor}
+%---------------------------------------------------------------------
+% PAGE LAYOUT AND STRUCTURE
+%---------------------------------------------------------------------
+\usepackage[margin=1.5cm]{geometry}   % Page margins
+\usepackage{scrextend}                % Extended layout tools
+\usepackage{titlesec}                 % Section title formatting
+\usepackage{fancyhdr}                 % Headers and footers
+\usepackage{lastpage}                 % Reference to last page
+\usepackage[bottom]{footmisc}         % Footnotes aligned to bottom
+\usepackage{tocloft}                  % TOC customisation
+\usepackage{import}                   % Import files/folders
+\usepackage{pdfpages}                 % Insert full PDFs
+\usepackage{calc}                     % Length arithmetic
+\usepackage{xspace}                   % Smarter spacing after macros
+\usepackage{datetime}                 % Legacy date formatting
+\usepackage[en-GB]{datetime2}         % Modern date formatting
+\DTMlangsetup[en-GB]{ord=omit}        % Remove 'st', 'nd', etc. from dates
+\usepackage[nonumberlist]{glossaries} % Glossary without page numbers
+\makeglossaries
+
+%---------------------------------------------------------------------
+% FONTS AND TYPOGRAPHY
+%---------------------------------------------------------------------
+\usepackage{fix-cm}                  % Enable scalable font sizes
+% \usepackage{color}                   % Basic colour support
+% \usepackage[dvipsnames,table,xcdraw]{xcolor} % Extended colours
+\usepackage{xcolor}
+\usepackage{gensymb}                 % Generic symbols (e.g. °)
+% \usepackage[garamond]{ebgaramond}    % Use EB Garamond font
+\usepackage{ebgaramond}
+\usepackage{ebgaramond-maths}
+
+%---------------------------------------------------------------------
+% GRAPHICS AND VISUALS
+%---------------------------------------------------------------------
+\usepackage{graphicx}                % Image inclusion
+\usepackage{float}                   % Improved float positioning
+\usepackage{wrapfig}                 % Wrap text around figures
+\usepackage{lscape}                  % Landscape pages
+\usepackage{rotating}                % Rotated figures/tables
+\usepackage{subcaption}              % Sub-figures support
+\usepackage{caption}                 % Caption formatting
+\usepackage{tikz}                    % Create vector graphics
+\usepackage{mdframed}                % Framed text boxes
+
+%---------------------------------------------------------------------
+% TABLES
+%---------------------------------------------------------------------
+\usepackage{array}                   % Custom column formatting
+\usepackage{booktabs}                % High-quality table lines
+\usepackage{tabularx}                % Tables with flexible width
+\usepackage{multirow}                % Multirow table cells
+\usepackage{hhline}                  % Fine-tuned horizontal lines
+
+%---------------------------------------------------------------------
+% LISTS AND ENUMERATION
+%---------------------------------------------------------------------
+\usepackage{enumitem}                % Custom list formatting
+
+%---------------------------------------------------------------------
+% TEXT ALIGNMENT AND JUSTIFICATION
+%---------------------------------------------------------------------
+\usepackage{ragged2e}                % Better text justification
+\usepackage{hyphenat}                % Hyphenation control
+
+%---------------------------------------------------------------------
+% REFERENCES, CITATIONS, AND LINKS
+%---------------------------------------------------------------------
+\usepackage{hyperref}                % Hyperlinks in PDF
+\usepackage{fancyref}                % Enhanced references
+\usepackage{url}                     % URL formatting
+\usepackage{natbib}                  % Author-year citation style
+
+%---------------------------------------------------------------------
+% VERBATIM AND CODE LISTINGS
+%---------------------------------------------------------------------
+\usepackage{fancyvrb}                % Code-style text environments
+
+%---------------------------------------------------------------------
+% MATHS
+%---------------------------------------------------------------------
+\usepackage{amsmath, amsthm, amssymb} % Core maths packages
+\usepackage{bm}                       % Bold maths symbols
+
+%---------------------------------------------------------------------
+% STAND ALONE
+%---------------------------------------------------------------------
+\usepackage{standalone}
+
+%---------------------------------------------------------------------
+%	DOCUMENT
+%---------------------------------------------------------------------
+\begin{document}
+%---------------------------------------------------------------------
+\include{0_documentproperties}
+%=====================================================================
+%	TITLE PAGE
+%=====================================================================
+\include{0_titlepage}
+%=====================================================================
+%	FRONT MATTER
+%=====================================================================
+\frontmatter
+%---------------------------------------------------------------------
+%	Declaration
+%---------------------------------------------------------------------
+\include{i_declaration}
+%---------------------------------------------------------------------
+%	Abstract
+%---------------------------------------------------------------------
+\include{ii_abstract}
+%---------------------------------------------------------------------
+%	Acknowledgements
+%---------------------------------------------------------------------
+\include{iii_acknowledgments}
+%---------------------------------------------------------------------
+% Table of Contents
+%---------------------------------------------------------------------
+\tableofcontents
+\pagebreak
+%---------------------------------------------------------------------
+% List of Figures
+%---------------------------------------------------------------------
+\listoffigures
+\addcontentsline{toc}{chapter}{List of Figures}
+\pagebreak
+%---------------------------------------------------------------------
+% List of Tables
+%---------------------------------------------------------------------
+\listoftables
+\addcontentsline{toc}{chapter}{List of Tables}
+
+%---------------------------------------------------------------------
+%	List of Symbols/Document conventions (optional)
+%---------------------------------------------------------------------
+\include{iv_listofsymbols}
+
+%---------------------------------------------------------------------
+%	Glossary (optional)
+%---------------------------------------------------------------------
+\include{v_glossary}
+
+%-------------------------------------------------------
+%	MAIN MATTER
+%=====================================================================
+\mainmatter
+% Create a separate file for each chapter. You may choose to rename these
+% chapters as needed.
+
+%---------------------------------------------------------------------
+% Chapter 1: Introduction
+%---------------------------------------------------------------------
+\subfile{1_intro}
+%---------------------------------------------------------------------
+% Chapter 2: Literature Review
+%---------------------------------------------------------------------
+\subfile{2_review}
+%---------------------------------------------------------------------
+% Chapter 3: Theoretical development
+%---------------------------------------------------------------------
+\subfile{3_ch3}
+%---------------------------------------------------------------------
+% Chapter 4: Design description
+%---------------------------------------------------------------------
+\subfile{4_ch4}
+%---------------------------------------------------------------------
+% Chapter 5: Experimental design
+%---------------------------------------------------------------------
+\subfile{5_ch5}
+%---------------------------------------------------------------------
+% Chapter 6: Results
+%---------------------------------------------------------------------
+\subfile{6_results}
+%---------------------------------------------------------------------
+% Chapter 7: Discussion
+%---------------------------------------------------------------------
+\subfile{7_discussion}
+%---------------------------------------------------------------------
+% Chapter 8: Conclusions
+%---------------------------------------------------------------------
+\subfile{8_conclusions}
+%---------------------------------------------------------------------
+% Chapter 9: Recommendations
+%---------------------------------------------------------------------
+\subfile{9_furtherwork}
+%---------------------------------------------------------------------
+% Appendices
+%---------------------------------------------------------------------
+\appendix
+%---------------------------------------------------------------------
+
+\renewcommand{\thechapter}{\Alph{chapter}} % Makes chapters A, B, C, etc.
+\renewcommand{\thesection}{\thechapter.\arabic{section}} % Makes sections A.1, A.2, etc.
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}} % Makes subsections A.1.1, A.1.2, etc.
+
+% Reset section counter at the beginning of each appendix chapter
+\setcounter{section}{0}
+%---------------------------------------------------------------------
+
+\include{A_gitrepo}
+\include{B_ethics}
+%\include{C_topicdescription}
+%\include{D_ECSA}
+%=====================================================================
+%	BACK MATTER
+%=====================================================================
+\backmatter
+%---------------------------------------------------------------------
+% Bibliography
+%---------------------------------------------------------------------
+\bibliographystyle{kluwer}
+{\small \bibliography{References}}
+\addcontentsline{toc}{chapter}{Bibliography}
+%---------------------------------------------------------------------
+\end{document}
+%---------------------------------------------------------------------
+%	End of the document
+%=====================================================================
+
+

@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20231120)
+	(version 20250114)
 	(generator "eeschema")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(uuid "3dfb1c48-d2ad-4d8f-acd1-0f7fc8bcd4e3")
 	(paper "A4")
 	(title_block
@@ -12,9 +12,13 @@
 	)
 	(lib_symbols
 		(symbol "Device:C_Small"
-			(pin_numbers hide)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
-				(offset 0.254) hide)
+				(offset 0.254)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -84,10 +88,10 @@
 			(symbol "C_Small_0_1"
 				(polyline
 					(pts
-						(xy -1.524 -0.508) (xy 1.524 -0.508)
+						(xy -1.524 0.508) (xy 1.524 0.508)
 					)
 					(stroke
-						(width 0.3302)
+						(width 0.3048)
 						(type default)
 					)
 					(fill
@@ -96,10 +100,10 @@
 				)
 				(polyline
 					(pts
-						(xy -1.524 0.508) (xy 1.524 0.508)
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
 					)
 					(stroke
-						(width 0.3048)
+						(width 0.3302)
 						(type default)
 					)
 					(fill
@@ -145,9 +149,12 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "Device:R"
-			(pin_numbers hide)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0)
 			)
@@ -266,12 +273,13 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "Sarah_Library:VEML3328"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "U"
+			(property "Reference" "U**"
 				(at -4.318 7.62 0)
 				(effects
 					(font
@@ -287,8 +295,8 @@
 					)
 				)
 			)
-			(property "Footprint" ""
-				(at 0 6.35 0)
+			(property "Footprint" "Sarah_Library:SMD_L3328_VIS"
+				(at 0 9.652 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -338,7 +346,7 @@
 							)
 						)
 					)
-					(number "1"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -356,7 +364,7 @@
 							)
 						)
 					)
-					(number "2"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -392,7 +400,7 @@
 							)
 						)
 					)
-					(number "4"
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -401,12 +409,17 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "power:GND"
 			(power)
-			(pin_numbers hide)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
-				(offset 0) hide)
+				(offset 0)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -497,12 +510,17 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "power:VCC"
 			(power)
-			(pin_numbers hide)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
-				(offset 0) hide)
+				(offset 0)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -574,7 +592,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0) (xy 0 2.54)
+						(xy 0 2.54) (xy 0.762 1.27)
 					)
 					(stroke
 						(width 0)
@@ -586,7 +604,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
+						(xy 0 0) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -617,7 +635,29 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
+	)
+	(text_box "VEML3328 Sensor"
+		(exclude_from_sim no)
+		(at 215.9 13.97 0)
+		(size 67.31 45.72)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify top)
+		)
+		(uuid "0ea27a97-098d-48b7-a322-61aa501a7068")
 	)
 	(junction
 		(at 232.41 39.37)
@@ -755,7 +795,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 38.1) (xy 242.57 39.37)
+			(xy 242.57 25.4) (xy 242.57 39.37)
 		)
 		(stroke
 			(width 0)
@@ -823,30 +863,9 @@
 		)
 		(uuid "d9cc936a-0732-4f6e-b546-c6c3f9517aa7")
 	)
-	(text_box "VEML3328 Sensor"
-		(exclude_from_sim no)
-		(at 215.9 13.97 0)
-		(size 67.31 45.72)
-		(stroke
-			(width 0)
-			(type dash)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(bold yes)
-			)
-			(justify top)
-		)
-		(uuid "0ea27a97-098d-48b7-a322-61aa501a7068")
-	)
 	(hierarchical_label "SCL"
 		(shape bidirectional)
 		(at 276.86 39.37 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -858,7 +877,6 @@
 	(hierarchical_label "SDA"
 		(shape bidirectional)
 		(at 276.86 43.18 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -876,7 +894,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "249c1700-ed0d-46d7-a990-384815ddc87d")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR018"
 			(at 232.41 55.88 0)
 			(effects
 				(font
@@ -921,20 +939,20 @@
 			)
 		)
 		(pin "1"
-			(uuid "8e6e55a2-7083-4346-89ec-4a6b1d781994")
+			(uuid "fdf6b5db-fedf-4798-b032-b77eddda3a5c")
 		)
 		(instances
 			(project "VEML3328_Sensor_Chain"
-				(path "/d5310b99-fef9-4476-9da4-84869003b025/64addf88-419e-4ab6-a3d5-cfc8f8e14e67"
-					(reference "#PWR029")
-					(unit 1)
-				)
 				(path "/d5310b99-fef9-4476-9da4-84869003b025/2a9261f3-2f8d-440f-92ef-b14a941b4b58"
-					(reference "#PWR035")
+					(reference "#PWR030")
 					(unit 1)
 				)
-				(path "/d5310b99-fef9-4476-9da4-84869003b025/2461f5ca-f521-4471-9c28-f2ad73ef08c6"
-					(reference "#PWR07")
+				(path "/d5310b99-fef9-4476-9da4-84869003b025/49b353ed-30c9-4ad0-93f1-e3c1d8c80fad"
+					(reference "#PWR024")
+					(unit 1)
+				)
+				(path "/d5310b99-fef9-4476-9da4-84869003b025/8a9df3cb-4db8-4c78-bcdb-052d9891928b"
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -950,7 +968,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2520cb61-8aba-4068-b4b1-d7b8f55a9c87")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR021"
 			(at 262.89 29.21 0)
 			(effects
 				(font
@@ -995,20 +1013,20 @@
 			)
 		)
 		(pin "1"
-			(uuid "99aa9278-1e57-4a96-b629-e7b9fb6f96a8")
+			(uuid "1015eef5-71d3-4a96-b3f8-0b1b57ae2b55")
 		)
 		(instances
 			(project "VEML3328_Sensor_Chain"
-				(path "/d5310b99-fef9-4476-9da4-84869003b025/64addf88-419e-4ab6-a3d5-cfc8f8e14e67"
-					(reference "#PWR025")
-					(unit 1)
-				)
 				(path "/d5310b99-fef9-4476-9da4-84869003b025/2a9261f3-2f8d-440f-92ef-b14a941b4b58"
-					(reference "#PWR031")
+					(reference "#PWR033")
 					(unit 1)
 				)
-				(path "/d5310b99-fef9-4476-9da4-84869003b025/2461f5ca-f521-4471-9c28-f2ad73ef08c6"
-					(reference "#PWR02")
+				(path "/d5310b99-fef9-4476-9da4-84869003b025/49b353ed-30c9-4ad0-93f1-e3c1d8c80fad"
+					(reference "#PWR027")
+					(unit 1)
+				)
+				(path "/d5310b99-fef9-4476-9da4-84869003b025/8a9df3cb-4db8-4c78-bcdb-052d9891928b"
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -1024,7 +1042,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "292585f7-04ba-48a4-83fd-14bf6ea479c7")
-		(property "Reference" "U3"
+		(property "Reference" "U2"
 			(at 251.46 31.75 0)
 			(effects
 				(font
@@ -1077,29 +1095,29 @@
 			)
 		)
 		(pin "1"
-			(uuid "77164446-6257-4611-9af4-dae39e2a82e0")
+			(uuid "830b59f2-4489-4566-b4ca-010c9830e825")
 		)
 		(pin "2"
-			(uuid "bde6099c-d9ef-4fcc-a24f-0e13d1fb5fa5")
+			(uuid "21f010d2-b415-448c-9f6b-9ee60f95c113")
 		)
 		(pin "3"
-			(uuid "7fcc1f71-aa9a-43ce-a9d6-a947bb05dd31")
+			(uuid "d1b44ed4-0502-4c4e-953e-56b9e3ef1e22")
 		)
 		(pin "4"
-			(uuid "a4a6910a-88dc-49df-9ad4-ab2f7b9eba9d")
+			(uuid "c31b6d93-3236-42c9-8067-c245ac79eb1f")
 		)
 		(instances
 			(project "VEML3328_Sensor_Chain"
-				(path "/d5310b99-fef9-4476-9da4-84869003b025/64addf88-419e-4ab6-a3d5-cfc8f8e14e67"
-					(reference "U3")
-					(unit 1)
-				)
 				(path "/d5310b99-fef9-4476-9da4-84869003b025/2a9261f3-2f8d-440f-92ef-b14a941b4b58"
 					(reference "U4")
 					(unit 1)
 				)
-				(path "/d5310b99-fef9-4476-9da4-84869003b025/2461f5ca-f521-4471-9c28-f2ad73ef08c6"
-					(reference "U1")
+				(path "/d5310b99-fef9-4476-9da4-84869003b025/49b353ed-30c9-4ad0-93f1-e3c1d8c80fad"
+					(reference "U3")
+					(unit 1)
+				)
+				(path "/d5310b99-fef9-4476-9da4-84869003b025/8a9df3cb-4db8-4c78-bcdb-052d9891928b"
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -1115,7 +1133,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "36dd0b01-3140-4402-bbb5-70861c7b9455")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR022"
 			(at 271.78 29.21 0)
 			(effects
 				(font
@@ -1160,20 +1178,20 @@
 			)
 		)
 		(pin "1"
-			(uuid "6da2221b-2032-4e33-affe-db7c79752240")
+			(uuid "3bbe7dcb-e0d0-4bfe-8467-207ac5d6dd5c")
 		)
 		(instances
 			(project "VEML3328_Sensor_Chain"
-				(path "/d5310b99-fef9-4476-9da4-84869003b025/64addf88-419e-4ab6-a3d5-cfc8f8e14e67"
-					(reference "#PWR026")
-					(unit 1)
-				)
 				(path "/d5310b99-fef9-4476-9da4-84869003b025/2a9261f3-2f8d-440f-92ef-b14a941b4b58"
-					(reference "#PWR032")
+					(reference "#PWR034")
 					(unit 1)
 				)
-				(path "/d5310b99-fef9-4476-9da4-84869003b025/2461f5ca-f521-4471-9c28-f2ad73ef08c6"
-					(reference "#PWR03")
+				(path "/d5310b99-fef9-4476-9da4-84869003b025/49b353ed-30c9-4ad0-93f1-e3c1d8c80fad"
+					(reference "#PWR028")
+					(unit 1)
+				)
+				(path "/d5310b99-fef9-4476-9da4-84869003b025/8a9df3cb-4db8-4c78-bcdb-052d9891928b"
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -1181,7 +1199,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 242.57 38.1 0)
+		(at 242.57 25.4 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1189,8 +1207,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3f85e1e3-e833-4e27-928b-49c8775f36fe")
-		(property "Reference" "#PWR027"
-			(at 242.57 41.91 0)
+		(property "Reference" "#PWR019"
+			(at 242.57 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1199,7 +1217,7 @@
 			)
 		)
 		(property "Value" "VCC"
-			(at 242.57 33.02 0)
+			(at 242.57 20.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1207,7 +1225,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 242.57 38.1 0)
+			(at 242.57 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1216,7 +1234,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 242.57 38.1 0)
+			(at 242.57 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1225,7 +1243,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 242.57 38.1 0)
+			(at 242.57 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1234,20 +1252,20 @@
 			)
 		)
 		(pin "1"
-			(uuid "b6b9d12f-623d-4362-9630-b6ea7a3bff79")
+			(uuid "896270a0-296f-40d4-90aa-723c5a53cc4c")
 		)
 		(instances
 			(project "VEML3328_Sensor_Chain"
-				(path "/d5310b99-fef9-4476-9da4-84869003b025/64addf88-419e-4ab6-a3d5-cfc8f8e14e67"
-					(reference "#PWR027")
-					(unit 1)
-				)
 				(path "/d5310b99-fef9-4476-9da4-84869003b025/2a9261f3-2f8d-440f-92ef-b14a941b4b58"
-					(reference "#PWR033")
+					(reference "#PWR031")
 					(unit 1)
 				)
-				(path "/d5310b99-fef9-4476-9da4-84869003b025/2461f5ca-f521-4471-9c28-f2ad73ef08c6"
-					(reference "#PWR05")
+				(path "/d5310b99-fef9-4476-9da4-84869003b025/49b353ed-30c9-4ad0-93f1-e3c1d8c80fad"
+					(reference "#PWR025")
+					(unit 1)
+				)
+				(path "/d5310b99-fef9-4476-9da4-84869003b025/8a9df3cb-4db8-4c78-bcdb-052d9891928b"
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -1263,7 +1281,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5191d673-38f7-4f7f-9390-fde9e49b5e73")
-		(property "Reference" "C6"
+		(property "Reference" "C2"
 			(at 234.95 43.1735 0)
 			(effects
 				(font
@@ -1318,22 +1336,22 @@
 			)
 		)
 		(pin "2"
-			(uuid "cf1fa780-6b8e-476d-85c0-fa87727252fc")
+			(uuid "b20d93b5-7117-46d2-ada5-a5ba24c5d498")
 		)
 		(pin "1"
-			(uuid "d90f95e3-2d59-4bef-9112-a6bda422f22c")
+			(uuid "282b8d49-cd36-4885-8502-18974b767827")
 		)
 		(instances
 			(project "VEML3328_Sensor_Chain"
-				(path "/d5310b99-fef9-4476-9da4-84869003b025/64addf88-419e-4ab6-a3d5-cfc8f8e14e67"
+				(path "/d5310b99-fef9-4476-9da4-84869003b025/2a9261f3-2f8d-440f-92ef-b14a941b4b58"
 					(reference "C6")
 					(unit 1)
 				)
-				(path "/d5310b99-fef9-4476-9da4-84869003b025/2a9261f3-2f8d-440f-92ef-b14a941b4b58"
-					(reference "C8")
+				(path "/d5310b99-fef9-4476-9da4-84869003b025/49b353ed-30c9-4ad0-93f1-e3c1d8c80fad"
+					(reference "C4")
 					(unit 1)
 				)
-				(path "/d5310b99-fef9-4476-9da4-84869003b025/2461f5ca-f521-4471-9c28-f2ad73ef08c6"
+				(path "/d5310b99-fef9-4476-9da4-84869003b025/8a9df3cb-4db8-4c78-bcdb-052d9891928b"
 					(reference "C2")
 					(unit 1)
 				)
@@ -1350,7 +1368,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "68adae6c-f787-4766-9c8b-8f10638c36b3")
-		(property "Reference" "C5"
+		(property "Reference" "C1"
 			(at 224.79 43.1735 0)
 			(effects
 				(font
@@ -1405,22 +1423,22 @@
 			)
 		)
 		(pin "2"
-			(uuid "5a146a93-ce43-47fe-b548-19d4215b56e0")
+			(uuid "f2347c1e-554f-4d51-b06f-de4d0776f4ae")
 		)
 		(pin "1"
-			(uuid "7feeac78-1719-4092-8c71-8e8825ffdd4e")
+			(uuid "fb5731dc-16de-43bb-9cd6-b21eb3ac30c1")
 		)
 		(instances
 			(project "VEML3328_Sensor_Chain"
-				(path "/d5310b99-fef9-4476-9da4-84869003b025/64addf88-419e-4ab6-a3d5-cfc8f8e14e67"
+				(path "/d5310b99-fef9-4476-9da4-84869003b025/2a9261f3-2f8d-440f-92ef-b14a941b4b58"
 					(reference "C5")
 					(unit 1)
 				)
-				(path "/d5310b99-fef9-4476-9da4-84869003b025/2a9261f3-2f8d-440f-92ef-b14a941b4b58"
-					(reference "C7")
+				(path "/d5310b99-fef9-4476-9da4-84869003b025/49b353ed-30c9-4ad0-93f1-e3c1d8c80fad"
+					(reference "C3")
 					(unit 1)
 				)
-				(path "/d5310b99-fef9-4476-9da4-84869003b025/2461f5ca-f521-4471-9c28-f2ad73ef08c6"
+				(path "/d5310b99-fef9-4476-9da4-84869003b025/8a9df3cb-4db8-4c78-bcdb-052d9891928b"
 					(reference "C1")
 					(unit 1)
 				)
@@ -1436,7 +1454,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a9cad746-9b46-479b-aaa8-52353cbb4d26")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR020"
 			(at 242.57 55.88 0)
 			(effects
 				(font
@@ -1481,20 +1499,20 @@
 			)
 		)
 		(pin "1"
-			(uuid "536e7c29-10a7-4cde-99e1-907276fbb85b")
+			(uuid "0237b63c-0788-4c41-a3f6-2a9cd3b90de5")
 		)
 		(instances
 			(project "VEML3328_Sensor_Chain"
-				(path "/d5310b99-fef9-4476-9da4-84869003b025/64addf88-419e-4ab6-a3d5-cfc8f8e14e67"
-					(reference "#PWR030")
-					(unit 1)
-				)
 				(path "/d5310b99-fef9-4476-9da4-84869003b025/2a9261f3-2f8d-440f-92ef-b14a941b4b58"
-					(reference "#PWR036")
+					(reference "#PWR032")
 					(unit 1)
 				)
-				(path "/d5310b99-fef9-4476-9da4-84869003b025/2461f5ca-f521-4471-9c28-f2ad73ef08c6"
-					(reference "#PWR08")
+				(path "/d5310b99-fef9-4476-9da4-84869003b025/49b353ed-30c9-4ad0-93f1-e3c1d8c80fad"
+					(reference "#PWR026")
+					(unit 1)
+				)
+				(path "/d5310b99-fef9-4476-9da4-84869003b025/8a9df3cb-4db8-4c78-bcdb-052d9891928b"
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -1510,7 +1528,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d4f4c9e0-3c42-4184-a426-395faa7176c9")
-		(property "Reference" "R7"
+		(property "Reference" "R5"
 			(at 274.32 29.2099 0)
 			(effects
 				(font
@@ -1565,23 +1583,23 @@
 			)
 		)
 		(pin "1"
-			(uuid "64118717-0d2e-420c-9786-4a7f210cde36")
+			(uuid "3d0e4420-b88e-47e9-a616-8eb2d3c19d5e")
 		)
 		(pin "2"
-			(uuid "f33f5390-9e93-4530-9baa-2bf71d266d08")
+			(uuid "8f9be349-7b1c-4288-9a4c-197c3b186b83")
 		)
 		(instances
 			(project "VEML3328_Sensor_Chain"
-				(path "/d5310b99-fef9-4476-9da4-84869003b025/64addf88-419e-4ab6-a3d5-cfc8f8e14e67"
-					(reference "R7")
-					(unit 1)
-				)
 				(path "/d5310b99-fef9-4476-9da4-84869003b025/2a9261f3-2f8d-440f-92ef-b14a941b4b58"
 					(reference "R9")
 					(unit 1)
 				)
-				(path "/d5310b99-fef9-4476-9da4-84869003b025/2461f5ca-f521-4471-9c28-f2ad73ef08c6"
-					(reference "R2")
+				(path "/d5310b99-fef9-4476-9da4-84869003b025/49b353ed-30c9-4ad0-93f1-e3c1d8c80fad"
+					(reference "R7")
+					(unit 1)
+				)
+				(path "/d5310b99-fef9-4476-9da4-84869003b025/8a9df3cb-4db8-4c78-bcdb-052d9891928b"
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -1596,7 +1614,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f451e1e1-3cc6-46af-9f9c-3df3991505ea")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR017"
 			(at 222.25 55.88 0)
 			(effects
 				(font
@@ -1641,20 +1659,20 @@
 			)
 		)
 		(pin "1"
-			(uuid "06386c86-4d95-40bc-92ee-f3b936a4ca1b")
+			(uuid "605e50ed-6847-4f11-a364-2dfd7b042769")
 		)
 		(instances
 			(project "VEML3328_Sensor_Chain"
-				(path "/d5310b99-fef9-4476-9da4-84869003b025/64addf88-419e-4ab6-a3d5-cfc8f8e14e67"
-					(reference "#PWR028")
-					(unit 1)
-				)
 				(path "/d5310b99-fef9-4476-9da4-84869003b025/2a9261f3-2f8d-440f-92ef-b14a941b4b58"
-					(reference "#PWR034")
+					(reference "#PWR029")
 					(unit 1)
 				)
-				(path "/d5310b99-fef9-4476-9da4-84869003b025/2461f5ca-f521-4471-9c28-f2ad73ef08c6"
-					(reference "#PWR06")
+				(path "/d5310b99-fef9-4476-9da4-84869003b025/49b353ed-30c9-4ad0-93f1-e3c1d8c80fad"
+					(reference "#PWR023")
+					(unit 1)
+				)
+				(path "/d5310b99-fef9-4476-9da4-84869003b025/8a9df3cb-4db8-4c78-bcdb-052d9891928b"
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -1670,7 +1688,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f7325653-f19a-4775-b00d-df76e0cb0e78")
-		(property "Reference" "R6"
+		(property "Reference" "R4"
 			(at 265.43 29.2099 0)
 			(effects
 				(font
@@ -1725,23 +1743,23 @@
 			)
 		)
 		(pin "1"
-			(uuid "02d83fc9-730f-4453-b6e8-a7ed5f00251f")
+			(uuid "e71e4321-fcbc-4e99-a679-705adb8d5f82")
 		)
 		(pin "2"
-			(uuid "9101e2ba-8e94-47d6-a5aa-8e2dc900ee32")
+			(uuid "5f62b66e-6703-4421-ae4a-7a9649c2a655")
 		)
 		(instances
 			(project "VEML3328_Sensor_Chain"
-				(path "/d5310b99-fef9-4476-9da4-84869003b025/64addf88-419e-4ab6-a3d5-cfc8f8e14e67"
-					(reference "R6")
-					(unit 1)
-				)
 				(path "/d5310b99-fef9-4476-9da4-84869003b025/2a9261f3-2f8d-440f-92ef-b14a941b4b58"
 					(reference "R8")
 					(unit 1)
 				)
-				(path "/d5310b99-fef9-4476-9da4-84869003b025/2461f5ca-f521-4471-9c28-f2ad73ef08c6"
-					(reference "R1")
+				(path "/d5310b99-fef9-4476-9da4-84869003b025/49b353ed-30c9-4ad0-93f1-e3c1d8c80fad"
+					(reference "R6")
+					(unit 1)
+				)
+				(path "/d5310b99-fef9-4476-9da4-84869003b025/8a9df3cb-4db8-4c78-bcdb-052d9891928b"
+					(reference "R4")
 					(unit 1)
 				)
 			)

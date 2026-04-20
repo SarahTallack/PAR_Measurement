@@ -1,14 +1,18 @@
 (kicad_sch
-	(version 20231120)
+	(version 20250114)
 	(generator "eeschema")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(uuid "5347518e-2dc4-4bba-a10e-ddadf0ed9f74")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Device:C_Small"
-			(pin_numbers hide)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
-				(offset 0.254) hide)
+				(offset 0.254)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -78,10 +82,10 @@
 			(symbol "C_Small_0_1"
 				(polyline
 					(pts
-						(xy -1.524 -0.508) (xy 1.524 -0.508)
+						(xy -1.524 0.508) (xy 1.524 0.508)
 					)
 					(stroke
-						(width 0.3302)
+						(width 0.3048)
 						(type default)
 					)
 					(fill
@@ -90,10 +94,10 @@
 				)
 				(polyline
 					(pts
-						(xy -1.524 0.508) (xy 1.524 0.508)
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
 					)
 					(stroke
-						(width 0.3048)
+						(width 0.3302)
 						(type default)
 					)
 					(fill
@@ -139,9 +143,12 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "Device:R"
-			(pin_numbers hide)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0)
 			)
@@ -260,6 +267,7 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "Sensor_Temperature:TMP117xxDRV"
 			(exclude_from_sim no)
@@ -303,7 +311,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Digital Temperature Sensor with I2C/SMBus Interface, 16 bits, +/-0.3° C, one-shot conversion, alert, nist traceable, EEPROM, WSON"
+			(property "Description" "Digital Temperature Sensor with I2C/SMBus Interface, 16 bits, ±0.3°C, one-shot conversion, alert, nist traceable, EEPROM, WSON"
 				(at 0 0 0)
 				(effects
 					(font
@@ -346,54 +354,6 @@
 			(symbol "TMP117xxDRV_1_1"
 				(polyline
 					(pts
-						(xy 2.413 -0.635) (xy 3.048 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.413 0) (xy 3.048 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.413 0.635) (xy 3.048 0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.413 1.27) (xy 3.048 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
 						(xy 2.413 1.905) (xy 2.413 -1.27)
 					)
 					(stroke
@@ -418,8 +378,56 @@
 				)
 				(polyline
 					(pts
-						(xy 3.683 1.905) (xy 3.683 -1.27)
+						(xy 2.413 1.27) (xy 3.048 1.27)
 					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.413 0.635) (xy 3.048 0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.413 0) (xy 3.048 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.413 -0.635) (xy 3.048 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 2.413 1.905)
+					(mid 3.048 2.5373)
+					(end 3.683 1.905)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -439,6 +447,18 @@
 						(type outline)
 					)
 				)
+				(polyline
+					(pts
+						(xy 3.683 1.905) (xy 3.683 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 				(rectangle
 					(start 3.683 -3.175)
 					(end 2.413 -1.27)
@@ -450,16 +470,22 @@
 						(type outline)
 					)
 				)
-				(arc
-					(start 3.683 1.905)
-					(mid 3.048 2.5373)
-					(end 2.413 1.905)
-					(stroke
-						(width 0.254)
-						(type default)
+				(pin bidirectional line
+					(at -10.16 5.08 0)
+					(length 2.54)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
 					)
-					(fill
-						(type none)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
 					)
 				)
 				(pin input line
@@ -473,42 +499,6 @@
 						)
 					)
 					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -10.16 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin open_collector line
-					(at 10.16 5.08 180)
-					(length 2.54)
-					(name "ALERT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -552,137 +542,35 @@
 						)
 					)
 				)
-				(pin bidirectional line
-					(at -10.16 5.08 0)
-					(length 2.54)
-					(name "SDA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-		)
-		(symbol "power:+1V8"
-			(power)
-			(pin_numbers hide)
-			(pin_names
-				(offset 0) hide)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Value" "+1V8"
-				(at 0 3.556 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+1V8\""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "+1V8_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+1V8_1_1"
 				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name "~"
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "1"
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 10.16 5.08 180)
+					(length 2.54)
+					(name "ALERT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -691,12 +579,17 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "power:GND"
 			(power)
-			(pin_numbers hide)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
-				(offset 0) hide)
+				(offset 0)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -787,35 +680,161 @@
 					)
 				)
 			)
+			(embedded_fonts no)
+		)
+		(symbol "power:VCC"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "VCC"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VCC\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "VCC_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VCC_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
 		)
 	)
 	(junction
-		(at 69.723 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "09d63309-f7af-44de-a557-e4cd733cf6dd")
-	)
-	(junction
-		(at 51.435 29.21)
+		(at 50.8 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "22ac42b2-a2fe-4c30-9ffe-2843543db87b")
 	)
 	(junction
-		(at 40.005 54.61)
+		(at 39.37 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c5fe3178-9786-4dbf-b766-7f5d9af5d47e")
 	)
 	(junction
-		(at 51.435 54.61)
+		(at 63.5 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f403fd26-b0a1-4fff-a595-dc8a886de24f")
+	)
+	(junction
+		(at 50.8 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fafdc850-2168-4cf2-83fd-d14d54f5b70b")
 	)
 	(wire
 		(pts
-			(xy 31.115 38.1) (xy 41.275 38.1)
+			(xy 30.48 36.83) (xy 40.64 36.83)
 		)
 		(stroke
 			(width 0)
@@ -825,7 +844,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.925 29.21) (xy 51.435 29.21)
+			(xy 34.29 27.94) (xy 50.8 27.94)
 		)
 		(stroke
 			(width 0)
@@ -835,7 +854,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.005 54.61) (xy 51.435 54.61)
+			(xy 39.37 53.34) (xy 50.8 53.34)
 		)
 		(stroke
 			(width 0)
@@ -845,7 +864,7 @@
 	)
 	(wire
 		(pts
-			(xy 51.435 53.34) (xy 51.435 54.61)
+			(xy 50.8 52.07) (xy 50.8 53.34)
 		)
 		(stroke
 			(width 0)
@@ -855,7 +874,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.723 36.068) (xy 69.723 38.1)
+			(xy 63.5 35.56) (xy 63.5 36.83)
 		)
 		(stroke
 			(width 0)
@@ -865,7 +884,7 @@
 	)
 	(wire
 		(pts
-			(xy 51.435 27.178) (xy 51.435 29.21)
+			(xy 50.8 25.4) (xy 50.8 27.94)
 		)
 		(stroke
 			(width 0)
@@ -875,7 +894,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.925 34.29) (xy 34.925 54.61)
+			(xy 34.29 33.02) (xy 34.29 53.34)
 		)
 		(stroke
 			(width 0)
@@ -885,7 +904,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.925 54.61) (xy 40.005 54.61)
+			(xy 34.29 53.34) (xy 39.37 53.34)
 		)
 		(stroke
 			(width 0)
@@ -895,7 +914,17 @@
 	)
 	(wire
 		(pts
-			(xy 40.005 45.72) (xy 40.005 54.61)
+			(xy 63.5 36.83) (xy 78.74 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4d30093-a2ca-4603-845f-ac65b355203a")
+	)
+	(wire
+		(pts
+			(xy 39.37 44.45) (xy 39.37 53.34)
 		)
 		(stroke
 			(width 0)
@@ -905,7 +934,7 @@
 	)
 	(wire
 		(pts
-			(xy 31.115 40.64) (xy 41.275 40.64)
+			(xy 30.48 39.37) (xy 40.64 39.37)
 		)
 		(stroke
 			(width 0)
@@ -915,17 +944,17 @@
 	)
 	(wire
 		(pts
-			(xy 69.723 38.1) (xy 61.595 38.1)
+			(xy 60.96 36.83) (xy 63.5 36.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b7c26021-bdb9-4004-883a-9a2a50a86916")
+		(uuid "b47cd29e-de3b-4f0b-9548-05a04b201177")
 	)
 	(wire
 		(pts
-			(xy 69.723 28.448) (xy 69.723 27.178)
+			(xy 63.5 25.4) (xy 63.5 27.94)
 		)
 		(stroke
 			(width 0)
@@ -935,7 +964,7 @@
 	)
 	(wire
 		(pts
-			(xy 51.435 29.21) (xy 51.435 33.02)
+			(xy 50.8 27.94) (xy 50.8 31.75)
 		)
 		(stroke
 			(width 0)
@@ -945,17 +974,7 @@
 	)
 	(wire
 		(pts
-			(xy 79.375 38.1) (xy 69.723 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ce64ae10-4914-4f14-811d-7b5a78594632")
-	)
-	(wire
-		(pts
-			(xy 51.435 54.61) (xy 51.435 57.15)
+			(xy 50.8 53.34) (xy 50.8 55.88)
 		)
 		(stroke
 			(width 0)
@@ -965,7 +984,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.005 45.72) (xy 41.275 45.72)
+			(xy 39.37 44.45) (xy 40.64 44.45)
 		)
 		(stroke
 			(width 0)
@@ -974,8 +993,7 @@
 		(uuid "f0553836-67fe-44e1-bee8-b63ac3ac3d32")
 	)
 	(label "ALERT"
-		(at 79.375 38.1 180)
-		(fields_autoplaced yes)
+		(at 78.74 36.83 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -986,8 +1004,7 @@
 	)
 	(hierarchical_label "SDA"
 		(shape bidirectional)
-		(at 31.115 38.1 180)
-		(fields_autoplaced yes)
+		(at 30.48 36.83 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -998,8 +1015,7 @@
 	)
 	(hierarchical_label "SCL"
 		(shape bidirectional)
-		(at 31.115 40.64 180)
-		(fields_autoplaced yes)
+		(at 30.48 39.37 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1010,7 +1026,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 34.925 31.75 180)
+		(at 34.29 30.48 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1018,8 +1034,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "023ade2c-5cf5-44f3-9204-5eef1f4c2516")
-		(property "Reference" "C4"
-			(at 37.465 30.4735 0)
+		(property "Reference" "C7"
+			(at 36.83 29.2035 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1028,7 +1044,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 37.465 33.0135 0)
+			(at 36.83 31.7435 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1037,7 +1053,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 34.925 31.75 0)
+			(at 34.29 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1046,7 +1062,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 34.925 31.75 0)
+			(at 34.29 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1055,7 +1071,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 34.925 31.75 0)
+			(at 34.29 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1064,7 +1080,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 34.925 31.75 0)
+			(at 34.29 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1073,7 +1089,7 @@
 			)
 		)
 		(property "Notes" "X7R"
-			(at 34.925 31.75 0)
+			(at 34.29 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1090,90 +1106,13 @@
 		(instances
 			(project "VEML3328_Sensor_Chain"
 				(path "/d5310b99-fef9-4476-9da4-84869003b025/c3073876-529c-4e91-9765-530e0e764723"
-					(reference "C4")
+					(reference "C7")
 					(unit 1)
 				)
 			)
 			(project "AS7341_Sensor_Chain"
 				(path "/d79ea9a0-de74-4f4e-8f51-90821959463c/c3073876-529c-4e91-9765-530e0e764723"
 					(reference "C4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+1V8")
-		(at 51.435 27.178 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "160defb7-b4f2-436b-b65b-caf9a45b0dde")
-		(property "Reference" "#PWR010"
-			(at 51.435 30.988 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+1V8"
-			(at 51.435 23.368 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 51.435 27.178 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 51.435 27.178 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+1V8\""
-			(at 51.435 27.178 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "326059a8-79d7-4fa5-975f-79191a0cbb8c")
-		)
-		(instances
-			(project "AS7341_Sensor_Node"
-				(path "/c1987cf1-7647-41fc-ad5e-e3e1acdacf7e/3f411de0-e7a3-4b7c-976f-821ff212db4d"
-					(reference "#PWR010")
-					(unit 1)
-				)
-			)
-			(project "VEML3328_Sensor_Chain"
-				(path "/d5310b99-fef9-4476-9da4-84869003b025/c3073876-529c-4e91-9765-530e0e764723"
-					(reference "#PWR010")
-					(unit 1)
-				)
-			)
-			(project "AS7341_Sensor_Chain"
-				(path "/d79ea9a0-de74-4f4e-8f51-90821959463c/c3073876-529c-4e91-9765-530e0e764723"
-					(reference "#PWR0103")
 					(unit 1)
 				)
 			)
@@ -1181,15 +1120,15 @@
 	)
 	(symbol
 		(lib_id "Sensor_Temperature:TMP117xxDRV")
-		(at 51.435 43.18 0)
+		(at 50.8 41.91 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "2420d96a-ef42-4503-a381-f3e3ea461415")
-		(property "Reference" "U2"
-			(at 66.675 46.99 0)
+		(property "Reference" "U5"
+			(at 66.04 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1197,7 +1136,7 @@
 			)
 		)
 		(property "Value" "TMP117xxDRV"
-			(at 66.675 49.53 0)
+			(at 66.04 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1205,7 +1144,7 @@
 			)
 		)
 		(property "Footprint" "Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm"
-			(at 52.705 52.07 0)
+			(at 52.07 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1215,7 +1154,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tmp117.pdf"
-			(at 52.705 54.61 0)
+			(at 52.07 53.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1224,8 +1163,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 51.435 43.18 0)
+		(property "Description" "Digital Temperature Sensor with I2C/SMBus Interface, 16 bits, ±0.3°C, one-shot conversion, alert, nist traceable, EEPROM, WSON"
+			(at 50.8 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1234,7 +1173,7 @@
 			)
 		)
 		(property "Extended" "1"
-			(at 51.435 43.18 0)
+			(at 50.8 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1243,7 +1182,7 @@
 			)
 		)
 		(property "LCSC" "C699536"
-			(at 51.435 43.18 0)
+			(at 50.8 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1252,7 +1191,7 @@
 			)
 		)
 		(property "Populate" "Yes"
-			(at 51.435 43.18 0)
+			(at 50.8 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1261,7 +1200,7 @@
 			)
 		)
 		(property "Notes" ""
-			(at 51.435 43.18 0)
+			(at 50.8 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1290,91 +1229,13 @@
 		(instances
 			(project "VEML3328_Sensor_Chain"
 				(path "/d5310b99-fef9-4476-9da4-84869003b025/c3073876-529c-4e91-9765-530e0e764723"
-					(reference "U2")
+					(reference "U5")
 					(unit 1)
 				)
 			)
 			(project "AS7341_Sensor_Chain"
 				(path "/d79ea9a0-de74-4f4e-8f51-90821959463c/c3073876-529c-4e91-9765-530e0e764723"
 					(reference "U2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+1V8")
-		(at 69.723 27.178 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a3842d75-d500-47ae-971c-f9f6e8e56c74")
-		(property "Reference" "#PWR012"
-			(at 69.723 30.988 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+1V8"
-			(at 69.723 22.098 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 69.723 27.178 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 69.723 27.178 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+1V8\""
-			(at 69.723 27.178 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "c9e8023a-4c2f-4fc9-a51f-c352bb3b0d6f")
-		)
-		(instances
-			(project "AS7341_Sensor_Node"
-				(path "/c1987cf1-7647-41fc-ad5e-e3e1acdacf7e/3f411de0-e7a3-4b7c-976f-821ff212db4d"
-					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-			(project "VEML3328_Sensor_Chain"
-				(path "/d5310b99-fef9-4476-9da4-84869003b025/c3073876-529c-4e91-9765-530e0e764723"
-					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-			(project "AS7341_Sensor_Chain"
-				(path "/d79ea9a0-de74-4f4e-8f51-90821959463c/c3073876-529c-4e91-9765-530e0e764723"
-					(reference "#PWR0102")
 					(unit 1)
 				)
 			)
@@ -1382,7 +1243,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 51.435 57.15 0)
+		(at 50.8 55.88 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1390,8 +1251,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b5467b7b-5f8d-4b7d-b77e-be98f1db10ea")
-		(property "Reference" "#PWR011"
-			(at 51.435 63.5 0)
+		(property "Reference" "#PWR036"
+			(at 50.8 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1400,7 +1261,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 51.435 61.595 0)
+			(at 50.8 60.325 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1408,7 +1269,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 51.435 57.15 0)
+			(at 50.8 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1417,7 +1278,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 51.435 57.15 0)
+			(at 50.8 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1426,7 +1287,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 51.435 57.15 0)
+			(at 50.8 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1446,7 +1307,7 @@
 			)
 			(project "VEML3328_Sensor_Chain"
 				(path "/d5310b99-fef9-4476-9da4-84869003b025/c3073876-529c-4e91-9765-530e0e764723"
-					(reference "#PWR011")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -1459,8 +1320,74 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VCC")
+		(at 50.8 25.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b6e4e025-ba57-48ae-825c-c0995de41e33")
+		(property "Reference" "#PWR035"
+			(at 50.8 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VCC"
+			(at 50.8 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 50.8 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5b58e0a5-717e-4a07-a590-feb5ac7e450b")
+		)
+		(instances
+			(project "VEML3328_Sensor_Chain"
+				(path "/d5310b99-fef9-4476-9da4-84869003b025/c3073876-529c-4e91-9765-530e0e764723"
+					(reference "#PWR035")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
-		(at 69.723 32.258 180)
+		(at 63.5 31.75 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1468,8 +1395,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "db959637-16a3-42e4-aa2f-2444ad047f10")
-		(property "Reference" "R5"
-			(at 72.263 30.9879 0)
+		(property "Reference" "R10"
+			(at 66.04 30.4799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1478,7 +1405,7 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at 72.263 33.5279 0)
+			(at 66.04 33.0199 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1487,7 +1414,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 71.501 32.258 90)
+			(at 65.278 31.75 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1496,7 +1423,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 69.723 32.258 0)
+			(at 63.5 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1505,7 +1432,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 69.723 32.258 0)
+			(at 63.5 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1514,7 +1441,7 @@
 			)
 		)
 		(property "LCSC" "C23162"
-			(at 69.723 32.258 0)
+			(at 63.5 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1523,7 +1450,7 @@
 			)
 		)
 		(property "Notes" ""
-			(at 69.723 32.258 0)
+			(at 63.5 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1546,13 +1473,79 @@
 			)
 			(project "VEML3328_Sensor_Chain"
 				(path "/d5310b99-fef9-4476-9da4-84869003b025/c3073876-529c-4e91-9765-530e0e764723"
-					(reference "R5")
+					(reference "R10")
 					(unit 1)
 				)
 			)
 			(project "AS7341_Sensor_Chain"
 				(path "/d79ea9a0-de74-4f4e-8f51-90821959463c/c3073876-529c-4e91-9765-530e0e764723"
 					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 63.5 25.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f5f83e97-0de5-48b1-9696-864cc0cd36f3")
+		(property "Reference" "#PWR037"
+			(at 63.5 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VCC"
+			(at 63.5 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 63.5 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a290345c-008b-4a1a-88b3-e83fcc0b0292")
+		)
+		(instances
+			(project "VEML3328_Sensor_Chain"
+				(path "/d5310b99-fef9-4476-9da4-84869003b025/c3073876-529c-4e91-9765-530e0e764723"
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)

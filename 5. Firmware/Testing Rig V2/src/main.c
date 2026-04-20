@@ -123,8 +123,8 @@ AS7343_SpectralData_t AS7343_spectral_data;
 VEML3328_Handle_t veml3328;
 VEML3328_Config_t veml3328_config = {
   .integration_time = VEML3328_IT_400MS,
-  .digital_gain = VEML3328_DG_2X,
-  .gain = VEML3328_GAIN_2X,
+  .digital_gain = VEML3328_DG_1X,
+  .gain = VEML3328_GAIN_1X,
   .sensitivity = VEML3328_SENS_HIGH,
   .mode = VEML3328_MODE_AUTO,
   .power_mode = VEML3328_POWER_ON     
@@ -198,12 +198,12 @@ int main(void)
 
 
   TCA9548A_Init(&tca9548a, &hi2c2, TCA9548A_ADDR_000);
-  // TCA9548A_SelectChannel(&tca9548a, TCA9548A_CHANNEL_7);
-  TCA9548A_SelectChannel(&tca9548a, TCA9548A_CHANNEL_0);
+  TCA9548A_SelectChannel(&tca9548a, TCA9548A_CHANNEL_7);
+  // TCA9548A_SelectChannel(&tca9548a, TCA9548A_CHANNEL_0);
 
   
   
-  VEML6040_SetConfiguration(&hi2c1, VEML6040_IT_320MS | VEML6040_AF_AUTO | VEML6040_SD_ENABLE);
+  // VEML6040_SetConfiguration(&hi2c1, VEML6040_IT_320MS | VEML6040_AF_AUTO | VEML6040_SD_ENABLE);
 	  
 
   // status = AS7341_ConfigureDevice(&AS7341_config);
@@ -220,15 +220,15 @@ int main(void)
 
 
 
-  // if (VEML3328_Init(&veml3328, &hi2c2) != HAL_OK) 
-  // {
-  //     printf("Error: Failed to initialize VEML3328!\r\n");
-  // }
-  // if (VEML3328_Configure(&veml3328, &veml3328_config) != HAL_OK){
-  //   printf("Error: Could not configure VEML3328\r\n");
-  // }
-  // VEML_Gain = pow(2, veml3328.config.gain);
-  // VEML_DGain = pow(2, veml3328.config.digital_gain);
+  if (VEML3328_Init(&veml3328, &hi2c2) != HAL_OK) 
+  {
+      printf("Error: Failed to initialize VEML3328!\r\n");
+  }
+  if (VEML3328_Configure(&veml3328, &veml3328_config) != HAL_OK){
+    printf("Error: Could not configure VEML3328\r\n");
+  }
+  VEML_Gain = pow(2, veml3328.config.gain);
+  VEML_DGain = pow(2, veml3328.config.digital_gain);
 
 
 
@@ -253,8 +253,8 @@ int main(void)
     // }
     // INA226_DebugRegisters(&ina226);
 
-    VEML_data = VEML_GetData(&hi2c1);
-		printf("%d,%d,%d,%d,%ld\r\n", VEML_data.r, VEML_data.g, VEML_data.b, VEML_data.w, VEML6040_IT_320MS);
+    // VEML_data = VEML_GetData(&hi2c1);
+		// printf("%d,%d,%d,%d,%ld\r\n", VEML_data.r, VEML_data.g, VEML_data.b, VEML_data.w, VEML6040_IT_320MS);
 
     // AS7341_ReadAllChannels(&AS7341_spectral_data);
     // printf("%d,%d,%d,%d,%d,%d,%d,%d,%d,%d,%d,%d,%d\r\n", 
@@ -272,32 +272,32 @@ int main(void)
     //         AS7341_config.integration_steps,
     //         AS7341_gain);
     
-    AS7343_StartMeasurement();
-    if (AS7343_WaitForData(1000)!= HAL_OK){
-      // printf("No data from sensor\r\n");
-    } //Error_Handler();
-    if (AS7343_ReadSpectralData(&AS7343_spectral_data) != HAL_OK){
-      printf("Could not read data\r\n");
-    } //Error_Handler();
-    AS7343_StopMeasurement();
+    // AS7343_StartMeasurement();
+    // if (AS7343_WaitForData(1000)!= HAL_OK){
+    //   // printf("No data from sensor\r\n");
+    // } //Error_Handler();
+    // if (AS7343_ReadSpectralData(&AS7343_spectral_data) != HAL_OK){
+    //   printf("Could not read data\r\n");
+    // } //Error_Handler();
+    // AS7343_StopMeasurement();
 
-    printf("%d,%d,%d,%d,%d,%d,%d,%d,%d,%d,%d,%d,%d,%d,%d,%d\n\r",
-            AS7343_spectral_data.f1,
-            AS7343_spectral_data.f2,
-            AS7343_spectral_data.fz,
-            AS7343_spectral_data.f3,
-            AS7343_spectral_data.f4,
-            AS7343_spectral_data.fy,
-            AS7343_spectral_data.f5,
-            AS7343_spectral_data.fxl,
-            AS7343_spectral_data.f6,
-            AS7343_spectral_data.f7,
-            AS7343_spectral_data.f8,
-            AS7343_spectral_data.clear_channel,
-            AS7343_spectral_data.nir,
-            AS7343_config.integration_time_selector,
-            AS7343_config.integration_step_size,
-            AS7343_gain);
+    // printf("%d,%d,%d,%d,%d,%d,%d,%d,%d,%d,%d,%d,%d,%d,%d,%d\n\r",
+    //         AS7343_spectral_data.f1,
+    //         AS7343_spectral_data.f2,
+    //         AS7343_spectral_data.fz,
+    //         AS7343_spectral_data.f3,
+    //         AS7343_spectral_data.f4,
+    //         AS7343_spectral_data.fy,
+    //         AS7343_spectral_data.f5,
+    //         AS7343_spectral_data.fxl,
+    //         AS7343_spectral_data.f6,
+    //         AS7343_spectral_data.f7,
+    //         AS7343_spectral_data.f8,
+    //         AS7343_spectral_data.clear_channel,
+    //         AS7343_spectral_data.nir,
+    //         AS7343_config.integration_time_selector,
+    //         AS7343_config.integration_step_size,
+    //         AS7343_gain);
 
     // printf("hello");
 

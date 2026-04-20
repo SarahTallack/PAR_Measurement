@@ -1,4 +1,0 @@
-R_G_B_BRIGHTNESS
-145mm distance
-
-data temp volt
