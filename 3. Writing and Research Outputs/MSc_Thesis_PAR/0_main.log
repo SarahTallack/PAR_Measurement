@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.4.9)  16 APR 2026 13:51
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.4.9)  21 APR 2026 11:54
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1755,17 +1755,17 @@ Package rerunfilecheck Info: File `0_main.out' has not changed.
  ) 
 Here is how much of TeX's memory you used:
  41461 strings out of 467349
- 812802 string characters out of 5419863
+ 812814 string characters out of 5419863
  1368007 words of memory out of 5000000
  69528 multiletter control sequences out of 15000+600000
  791681 words of font info for 110 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  108i,17n,131p,2577b,926s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-pdfTeX warning (dest): name{https://github.com/username/project} has been referenced but does not exist, replaced by a fixed one
+pdfTeX warning (dest): name{https://github.com/SarahTallack/PAR_Measurement} has been referenced but does not exist, replaced by a fixed one
 
 <c:/texlive/2026/texmf-dist/fonts/type1/public/ebgaramond/EBGaramond-Bold.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/ebgaramond/EBGaramond-BoldItalic.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/ebgaramond/EBGaramond-Italic.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/ebgaramond/EBGaramond-Regular.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb>
-Output written on 0_main.pdf (28 pages, 1620000 bytes).
+Output written on 0_main.pdf (28 pages, 1620351 bytes).
 PDF statistics:
  671 PDF objects out of 1000 (max. 8388607)
  593 compressed objects within 6 object streams
