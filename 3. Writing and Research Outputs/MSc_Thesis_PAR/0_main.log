@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.4.9)  21 APR 2026 11:54
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.4.9)  9 JUL 2026 12:21
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1465,7 +1465,7 @@ LaTeX Font Info:    Font shape `T1/EBGaramond-OsF/b/n' will be
 (Font)              scaled to size 24.88pt on input line 10.
 LaTeX Font Info:    Font shape `T1/EBGaramond-OsF/m/n' will be
 (Font)              scaled to size 14.4pt on input line 15.
-<figs/0_logos/logo_uct.png, id=183, 356.532pt x 362.3136pt>
+<figs/0_logos/logo_uct.png, id=195, 356.532pt x 362.3136pt>
 File: figs/0_logos/logo_uct.png Graphic file (type png)
 <use figs/0_logos/logo_uct.png>
 Package pdftex.def Info: figs/0_logos/logo_uct.png  used on input line 21.
@@ -1474,7 +1474,7 @@ LaTeX Font Info:    Font shape `T1/EBGaramond-OsF/b/n' will be
 (Font)              scaled to size 14.4pt on input line 27.
 LaTeX Font Info:    Font shape `T1/EBGaramond-OsF/m/it' will be
 (Font)              scaled to size 10.95pt on input line 43.
-<figs/0_logos/logo_aru.jpg, id=185, 1415.2875pt x 1024.82875pt>
+<figs/0_logos/logo_aru.jpg, id=197, 1415.2875pt x 1024.82875pt>
 File: figs/0_logos/logo_aru.jpg Graphic file (type jpg)
 <use figs/0_logos/logo_aru.jpg>
 Package pdftex.def Info: figs/0_logos/logo_aru.jpg  used on input line 75.
@@ -1509,12 +1509,12 @@ LaTeX Font Info:    Font shape `TS1/EBGaramond-OsF/m/n' will be
 (Font)              scaled to size 8.0pt on input line 75.
 LaTeX Font Info:    Font shape `TS1/EBGaramond-OsF/m/n' will be
 (Font)              scaled to size 6.0pt on input line 75.
-<figs/0_logos/logo_eee.jpg, id=186, 1516.66624pt x 1511.6475pt>
+<figs/0_logos/logo_eee.jpg, id=198, 1516.66624pt x 1511.6475pt>
 File: figs/0_logos/logo_eee.jpg Graphic file (type jpg)
 <use figs/0_logos/logo_eee.jpg>
 Package pdftex.def Info: figs/0_logos/logo_eee.jpg  used on input line 75.
 (pdftex.def)             Requested size: 57.09238pt x 56.9055pt.
-<figs/0_logos/logo_MARIS.jpg, id=187, 3383.64125pt x 1357.07pt>
+<figs/0_logos/logo_MARIS.jpg, id=199, 3383.64125pt x 1357.07pt>
 File: figs/0_logos/logo_MARIS.jpg Graphic file (type jpg)
 <use figs/0_logos/logo_MARIS.jpg>
 Package pdftex.def Info: figs/0_logos/logo_MARIS.jpg  used on input line 75.
@@ -1630,13 +1630,13 @@ l.47 \end
 
 
 
-]) (./2_review.tex
+]) (./2_lit_review.tex
 Chapter 2.
 [2
 
 
 ]
-<figs/Background/miz_diagram_2.png, id=418, 939.51pt x 651.18282pt>
+<figs/Background/miz_diagram_2.png, id=433, 939.51pt x 651.18282pt>
 File: figs/Background/miz_diagram_2.png Graphic file (type png)
 <use figs/Background/miz_diagram_2.png>
 Package pdftex.def Info: figs/Background/miz_diagram_2.png  used on input line 59.
@@ -1644,7 +1644,7 @@ Package pdftex.def Info: figs/Background/miz_diagram_2.png  used on input line 5
 LaTeX Font Info:    Font shape `T1/EBGaramond-OsF/b/n' will be
 (Font)              scaled to size 9.0pt on input line 60.
  [3]
-<figs/Background/spectra_bidigare.jpg, id=451, 339.51843pt x 262.73157pt>
+<figs/Background/spectra_bidigare.jpg, id=467, 339.51843pt x 262.73157pt>
 File: figs/Background/spectra_bidigare.jpg Graphic file (type jpg)
 <use figs/Background/spectra_bidigare.jpg>
 Package pdftex.def Info: figs/Background/spectra_bidigare.jpg  used on input line 79.
@@ -1653,13 +1653,13 @@ LaTeX Font Info:    Font shape `T1/EBGaramond-OsF/m/n' will be
 (Font)              scaled to size 8.0pt on input line 80.
 LaTeX Font Info:    Font shape `T1/EBGaramond-OsF/b/n' will be
 (Font)              scaled to size 8.0pt on input line 80.
-<figs/Background/spectra_bricaud.jpg, id=452, 319.1925pt x 261.97874pt>
+<figs/Background/spectra_bricaud.jpg, id=468, 319.1925pt x 261.97874pt>
 File: figs/Background/spectra_bricaud.jpg Graphic file (type jpg)
 <use figs/Background/spectra_bricaud.jpg>
 Package pdftex.def Info: figs/Background/spectra_bricaud.jpg  used on input line 85.
 (pdftex.def)             Requested size: 217.66515pt x 178.65086pt.
  [4 <./figs/Background/miz_diagram_2.png>]
-<figs/Background/spectra_lesley.png, id=475, 960.58875pt x 715.67375pt>
+<figs/Background/spectra_lesley.png, id=490, 960.58875pt x 715.67375pt>
 File: figs/Background/spectra_lesley.png Graphic file (type png)
 <use figs/Background/spectra_lesley.png>
 Package pdftex.def Info: figs/Background/spectra_lesley.png  used on input line 98.
@@ -1670,44 +1670,59 @@ Overfull \hbox (21.4763pt too wide) in paragraph at lines 113--114
  []
 
 [5 <./figs/Background/spectra_bidigare.jpg> <./figs/Background/spectra_bricaud.jpg> <./figs/Background/spectra_lesley.png>]
-<figs/Background/TCS3472_photodiode_responsivity.png, id=526, 383.93437pt x 428.35031pt>
+<figs/Background/TCS3472_photodiode_responsivity.png, id=541, 383.93437pt x 428.35031pt>
 File: figs/Background/TCS3472_photodiode_responsivity.png Graphic file (type png)
 <use figs/Background/TCS3472_photodiode_responsivity.png>
 Package pdftex.def Info: figs/Background/TCS3472_photodiode_responsivity.png  used on input line 153.
 (pdftex.def)             Requested size: 230.46576pt x 257.1298pt.
- [6]) (./3_ch3.tex [7 <./figs/Background/TCS3472_photodiode_responsivity.png>]
+ [6]) (./3_system_overview.tex [7 <./figs/Background/TCS3472_photodiode_responsivity.png>]
 Chapter 3.
-) (./4_ch4.tex [8
+) (./4_hardware_design.tex [8
 
 
 ]
 Chapter 4.
-) (./5_ch5.tex [9
+) (./4_firmware_design.tex [9
 
 
 ]
 Chapter 5.
-) (./6_results.tex [10
+) (./4_testing_rig_design.tex [10
 
 
 ]
 Chapter 6.
-) (./7_discussion.tex [11
+) (./5_sensor_verification.tex [11
 
 
 ]
 Chapter 7.
-) (./8_conclusions.tex [12
+) (./5_system_verification.tex [12
 
 
 ]
 Chapter 8.
-) (./9_furtherwork.tex [13
+) (./6_results.tex [13
 
 
 ]
 Chapter 9.
-) [14
+) (./7_discussion.tex [14
+
+
+]
+Chapter 10.
+) (./8_conclusions.tex [15
+
+
+]
+Chapter 11.
+) (./9_furtherwork.tex [16
+
+
+]
+Chapter 12.
+) [17
 
 
 ]
@@ -1715,14 +1730,14 @@ Chapter 9.
 
  (./A_gitrepo.tex
 Appendix A.
-) [15
+) [18
 
 
 
 ]
 \openout2 = `B_ethics.aux'.
 
- (./B_ethics.tex) [16
+ (./B_ethics.tex) [19
 
 
 
@@ -1730,20 +1745,20 @@ Appendix A.
 
 ]
 LaTeX Font Info:    Font shape `T1/EBGaramond-OsF/m/n' will be
-(Font)              scaled to size 10.0pt on input line 254.
+(Font)              scaled to size 10.0pt on input line 257.
  (./0_main.bbl
 LaTeX Font Info:    Font shape `T1/EBGaramond-OsF/m/it' will be
 (Font)              scaled to size 10.0pt on input line 4.
 LaTeX Font Info:    Font shape `T1/EBGaramond-OsF/b/n' will be
 (Font)              scaled to size 10.0pt on input line 4.
- [17
+ [20
 
 
 
 
 
 
-]) [18] 
+]) [21] 
 enddocument/afterlastpage (AED): lastpage setting LastPage.
 (./0_main.aux (./0_documentproperties.aux) (./0_titlepage.aux) (./i_declaration.aux) (./ii_abstract.aux) (./iii_acknowledgments.aux) (./iv_listofsymbols.aux) (./v_glossary.aux) (./A_gitrepo.aux) (./B_ethics.aux))
  ***********
@@ -1751,13 +1766,13 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2026-03-20>
  ***********
 Package rerunfilecheck Info: File `0_main.out' has not changed.
-(rerunfilecheck)             Checksum: EAF3B4D5054C1DC4B9FE2ADBED8F45F0;7429.
+(rerunfilecheck)             Checksum: 92E921A553C578DB08AA12725776ECFB;7980.
  ) 
 Here is how much of TeX's memory you used:
- 41461 strings out of 467349
- 812814 string characters out of 5419863
- 1368007 words of memory out of 5000000
- 69528 multiletter control sequences out of 15000+600000
+ 41497 strings out of 467349
+ 813992 string characters out of 5419863
+ 1368169 words of memory out of 5000000
+ 69549 multiletter control sequences out of 15000+600000
  791681 words of font info for 110 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  108i,17n,131p,2577b,926s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -1765,10 +1780,10 @@ Here is how much of TeX's memory you used:
 pdfTeX warning (dest): name{https://github.com/SarahTallack/PAR_Measurement} has been referenced but does not exist, replaced by a fixed one
 
 <c:/texlive/2026/texmf-dist/fonts/type1/public/ebgaramond/EBGaramond-Bold.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/ebgaramond/EBGaramond-BoldItalic.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/ebgaramond/EBGaramond-Italic.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/ebgaramond/EBGaramond-Regular.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb>
-Output written on 0_main.pdf (28 pages, 1620351 bytes).
+Output written on 0_main.pdf (31 pages, 1621860 bytes).
 PDF statistics:
- 671 PDF objects out of 1000 (max. 8388607)
- 593 compressed objects within 6 object streams
- 119 named destinations out of 1000 (max. 500000)
- 423 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 701 PDF objects out of 1000 (max. 8388607)
+ 619 compressed objects within 7 object streams
+ 125 named destinations out of 1000 (max. 500000)
+ 447 words of extra memory for PDF output out of 10000 (max. 10000000)
 

@@ -29,20 +29,23 @@
 \contentsline {subsection}{\numberline {2.4.2}Measuring PAR using photodiodes}{6}{subsection.2.4.2}%
 \contentsline {subsection}{\numberline {2.4.3}Deployment of PAR sensor chains in the Arctic}{6}{subsection.2.4.3}%
 \contentsline {section}{\numberline {2.5}Summary}{7}{section.2.5}%
-\contentsline {chapter}{\numberline {3}Testing Rig Design}{8}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Overview}{8}{section.3.1}%
-\contentsline {section}{\numberline {3.2}Design Requirements and Constraints}{8}{section.3.2}%
-\contentsline {section}{\numberline {3.3}Mechanical Configuration}{8}{section.3.3}%
-\contentsline {section}{\numberline {3.4}Light Input Selection}{8}{section.3.4}%
-\contentsline {section}{\numberline {3.5}Light Input Selection}{8}{section.3.5}%
-\contentsline {chapter}{\numberline {4}Design description}{9}{chapter.4}%
-\contentsline {chapter}{\numberline {5}Experimental design}{10}{chapter.5}%
-\contentsline {chapter}{\numberline {6}Results}{11}{chapter.6}%
-\contentsline {chapter}{\numberline {7}Discussion}{12}{chapter.7}%
-\contentsline {chapter}{\numberline {8}Conclusions}{13}{chapter.8}%
-\contentsline {chapter}{\numberline {9}Further work}{14}{chapter.9}%
+\contentsline {chapter}{\numberline {3}System Overview}{8}{chapter.3}%
+\contentsline {chapter}{\numberline {4}Hardware design}{9}{chapter.4}%
+\contentsline {chapter}{\numberline {5}Firmware Design}{10}{chapter.5}%
+\contentsline {chapter}{\numberline {6}Testing Rig Design}{11}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Overview}{11}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Design Requirements and Constraints}{11}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Mechanical Configuration}{11}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Light Input Selection}{11}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Light Input Selection}{11}{section.6.5}%
+\contentsline {chapter}{\numberline {7}Sensor Verification and Characterisation}{12}{chapter.7}%
+\contentsline {chapter}{\numberline {8}System Testing and Verification}{13}{chapter.8}%
+\contentsline {chapter}{\numberline {9}Results}{14}{chapter.9}%
+\contentsline {chapter}{\numberline {10}Discussion}{15}{chapter.10}%
+\contentsline {chapter}{\numberline {11}Conclusions}{16}{chapter.11}%
+\contentsline {chapter}{\numberline {12}Further work}{17}{chapter.12}%
 \renewcommand {\cftchappresnum }{Appendix }
-\contentsline {chapter}{\numberline {A}GitHub repository}{15}{appendix.A}%
-\contentsline {section}{\numberline {A.1}Title for appendix A.1}{15}{section.A.1}%
-\contentsline {chapter}{Appendix B: Ethics approval}{16}{appendix*.11}%
-\contentsline {chapter}{Bibliography}{18}{appendix*.12}%
+\contentsline {chapter}{\numberline {A}GitHub repository}{18}{appendix.A}%
+\contentsline {section}{\numberline {A.1}Title for appendix A.1}{18}{section.A.1}%
+\contentsline {chapter}{Appendix B: Ethics approval}{19}{appendix*.11}%
+\contentsline {chapter}{Bibliography}{21}{appendix*.12}%
