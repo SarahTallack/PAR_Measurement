@@ -1,0 +1,164 @@
+%*********************************************************************
+%	EXPERIMENTS
+%*********************************************************************
+\documentclass[0_main.tex]{subfiles}
+\begin{document}
+\chapter{Hardware design}
+\label{ch:hw_design}
+%---------------------------------------------------------------------
+% Sensor node designs are done, two sensor chain designs, plus the I2C multiplexer initial design.
+% Likely done with the majority of hardware at this point - not sure if the epoxy/resin stuff should be included in this chapter - yes it should
+
+%---------------------------------------------------------------------
+\section{Sensor Selection}
+\label{sec:hw_design.sensor_selection}
+This section will outline the specifications required of the sensor to be used as a PAR sensor. Additionally, the sensors selected will be compared on a datasheet level.
+
+%---------------------------------------------------------------------
+\subsection{Considerations for sensor selection}
+\label{sec:hw_design.sensor_selection.considerations}
+
+The goal of this project is to eventually be able to deploy a chain of optical sensors through sea-ice. As such, the sensors selected should be able to operate in temperatures down to -10\degree C. AS we are specifically interested in the light availability in the late winter months, the sensors should be able to operate in low light conditions with an appropriate sensitivity.
+
+Additionally, the sensors should be comparably cheaper than a commercial PAR sensor. Finally, the sensors should be have a relatively low power-consumption.
+
+%---------------------------------------------------------------------
+\subsection{Sensor Overview}
+\label{sec:hw_design.sensor_selection.overview}
+
+There are two general approaches when designing a PAR sensor from off-the-shelf components. The first approach is to use individual silicon photodiodes with carefully selected optical filters which help mimic the ideal response of a PAR sensor. The next approach is the use of digital light sensing chips, such as light-to-frequency converters, or multi-channel spectral sensors (including RGB sensors).
+
+The first approach was not considered for this project, as it can be difficult and costly to acquire optical filters. For this project the additional information available from multi-channel spectral sensors was desirable, so a light-to-frequency sensor was not considered.
+
+%---------------------------------------------------------------------
+\subsubsection{AS7341 and AS7343}
+These two sensors belong to the same family of sensors developed by ams-OSRAM. Both sensors are multi-channel spectral sensors, and are available in the same 8-pin IC package type. They feature photodiode arrays which are placed beneath an aperture hole. Additionally, the sensors both have a programmable gain and integration time, allowing for high and low sensitivity applications. 
+
+\autoref{fig:sensor_arrays} shows the photodiode array layout for the AS7341 and AS7343. From these figures it can be noted that the AS7341 has a a more uniform photodiode layout, while the AS7343 makes use of different sized areas for different photodiodes.
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.45\linewidth}
+        \centering
+        \includegraphics[height=6cm]{figs/hw_dev/as7341_array.jpg} 
+        \caption{}
+        \label{fig:as7341_array}
+    \end{subfigure}
+    % \hfill
+    \begin{subfigure}[b]{0.425\linewidth}
+        \centering
+        \includegraphics[height=6cm]{figs/hw_dev/as7343_array.jpg} 
+        \caption{}
+        \label{fig:as7343_array}
+    \end{subfigure}
+    \hfill
+    \caption{\textbf{Sensor photodiode arrays} for (a) \textbf{AS7341}, taken from \cite{AS7341_datasheet} and (b) \textbf{AS7343}, taken from \cite{AS7343_datasheet}.}
+    \label{fig:sensor_arrays}
+\end{figure}
+
+\autoref{fig:sensor_spectral} shows the spectral responsivity for the two sensors. From this figure it can be noted that the AS7341 has 11 channels total, while the AS7343 has 14 channels total. In addition to channels in the visible light range, these sensors also feature a CLEAR channel (unfiltered photodiode), and a near-infrared channel.
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.45\linewidth}
+        \centering
+        \includegraphics[height=4cm]{figs/hw_dev/as7341_response.jpg} 
+        \caption{}
+        \label{fig:as7341_res}
+    \end{subfigure}
+    % \hfill
+    \begin{subfigure}[b]{0.425\linewidth}
+        \centering
+        \includegraphics[height=4cm]{figs/hw_dev/as7343_response.jpg} 
+        \caption{}
+        \label{fig:as7343_res}
+    \end{subfigure}
+    \hfill
+    \caption{\textbf{Spectral Responsivity} for (a) \textbf{AS7341}, taken from \cite{AS7341_datasheet} and (b) \textbf{AS7343}, taken from \cite{AS7343_datasheet}.}
+    \label{fig:sensor_spectral}
+\end{figure}
+
+These sensors also have an operating temperature of -30\degree C to +80\degree C, making them appropriate for deployment through sea-ice
+
+%---------------------------------------------------------------------
+\subsubsection{VEML3328}
+This sensor is a digital RGBW (red-green-blue-white) sensor. It communicates via I2C and comes in a 4-pin IC package. In contrast to the AS-series of sensors, it does not feature an aperture hole above the photodiodes. Rather it is a flat package type where the actual sensors are exposed to planar light.
+
+\autoref{fig:veml3328_res} shows the spectral responsivity of the sensor. The sensor features a red, green and blue channel, along with a clear (unfiltered) channel and an infrared channel.
+
+\begin{figure} [H]
+    \centering
+    \includegraphics[height=4cm]{figs/hw_dev/veml_response.jpg}
+    \caption{\textbf{Spectral Responsivity of the VEML3328}, taken from \citep{VEML3328_datasheet}.}
+    \label{fig:veml3328_res}
+\end{figure}
+
+This sensor also has two programmable gains, as well as a programmable integration time. Additionally, it has an operating temperature  of -40\degree C to +85\degree C.
+
+The VEML3328 is also available in a side mounted package which may be useful for this application.
+
+%---------------------------------------------------------------------
+\subsection{Sensor Breakout Boards}
+\label{sec:hw_design.sensor_boards}
+To characterise and compare the three chosen sensors, they were all populated onto breakout boards with the same dimensions and sensor location. \autoref{fig:sensor_board} shows the layout of the sensor breakout boards.
+
+\begin{figure} [H]
+    \centering
+    \includegraphics[height=4cm]{figs/hw_dev/sensor_node.png}
+    \caption{\textbf{Sensor breakout board layout}}
+    \label{fig:sensor_board}
+\end{figure}
+
+%---------------------------------------------------------------------
+\section{Sensor Chain Development}
+\label{sec:hw_design.sensor_chain}
+
+As all of the sensors chosen as candidates for the sensor chain use I2C communication, this requires some additional hardware to be able to expand the sensor node into a sensor chain. The solution for this is an I2C multiplexer, which allows you to connect a number of devices with the same address to the same I2C lines. 
+
+\subsection{I2C Multiplexer}
+The \textbf{TCA9548A} was selected as a potential I2C multiplexer chip. It has a 3 bit programmable address, allowing up to 8 unique addresses for the multiplexer itself. The multiplexer has 8 downstream channels, allowing 8 of the same device to be connected to the multiplexer. Thus, up to 64 sensors can be connected in a chain to the same I2C pins using the multiplexer.
+
+The multiplexer was first populated onto a breakout board, which is designed to give access to all 8 downstream channels, as well as to supply power to the sensor boards.
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.45\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figs/hw_dev/multiplexer_breakout.png} 
+        \caption{Board layout with TCA9548A populated}
+        \label{fig:multiplexer_board}
+    \end{subfigure}
+    % \hfill
+    \begin{subfigure}[b]{0.425\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figs/hw_dev/sensor_chain_breakout.png} 
+        \caption{Example of how sensor nodes are designed to fit with the TCA9548A board.}
+        \label{fig:multiplexer_node_layout}
+    \end{subfigure}
+    \hfill
+    \caption{}
+    \label{fig:multiplexer}
+\end{figure}
+
+\subsection{Sensor Chain Initial Design}
+
+For the first sensor chain iteration, sensor chain modules were designed with three identical optical sensors connected to an I2C multiplexer. The board is designed to be connected to itself. The pull-up resistors include a jumper so that the main I2C bus is not pulled up by multiple resistors. The sensors were spaced an equal distance apart and the boards were designed to maintain this distance between connected boards. \autoref{fig:sensor_chain_diagram} shows the spacing of sensors and connection between sensor chain modules.
+
+\begin{figure} [H]
+    \centering
+    \includegraphics[height=4cm]{figs/hw_dev/sensor_chain_connections.png}
+    \caption{\textbf{Sensor chain PCB inter-board Connection}}
+    \label{fig:sensor_chain_diagram}
+\end{figure}
+
+The AS7341 and VEML3328 were selected to be populated onto sensor chain boards. This will allow a comparison of their operation in a chain.
+
+% \begin{figure} [H]
+%     \centering
+%     \includegraphics[height=4cm]{figs/hw_dev/sensor_chain_PCB_top.png}
+%     \caption{\textbf{AS7341 Sensor Chain PCB top view}}
+%     \label{fig:sensor_chain_PCB}
+% \end{figure}
+
+\end{document}
+%*********************************************************************

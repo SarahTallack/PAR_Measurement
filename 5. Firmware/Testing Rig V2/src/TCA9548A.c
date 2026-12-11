@@ -294,6 +294,7 @@ TCA9548A_Status_t TCA9548A_SelectChannel(TCA9548A_Handle_t* handle,
     TCA9548A_DEBUG("Selecting channels: 0x%02X", channels);
     
     return TCA9548A_WriteControlRegister(handle, channels);
+    HAL_Delay(5);
 }
 
 /**
@@ -410,6 +411,8 @@ TCA9548A_Status_t TCA9548A_ScanSingleChannel(TCA9548A_Handle_t* handle,
     if (status != TCA9548A_OK) {
         return status;
     }
+
+    HAL_Delay(10);
     
     TCA9548A_DEBUG("Scanning channel %d...", channel);
     
@@ -428,6 +431,7 @@ TCA9548A_Status_t TCA9548A_ScanSingleChannel(TCA9548A_Handle_t* handle,
     }
     
     TCA9548A_DEBUG("Channel %d: Found %d devices", channel, result->device_count);
+    HAL_Delay(10);
     
     return TCA9548A_OK;
 }

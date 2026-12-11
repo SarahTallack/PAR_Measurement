@@ -1,0 +1,80 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36" version="27.0.6">
+  <diagram name="Page-1" id="n2MuWcuqLxdv0POWNI67">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="cDvTFfkrSQ7d8m-3Oznm-15" value="" style="whiteSpace=wrap;html=1;fillColor=none;dashed=1;dashPattern=8 8;" vertex="1" parent="1">
+          <mxGeometry x="260" y="90" width="320" height="270" as="geometry" />
+        </mxCell>
+        <mxCell id="cDvTFfkrSQ7d8m-3Oznm-1" value="" style="whiteSpace=wrap;html=1;fillColor=none;dashed=1;dashPattern=8 8;" vertex="1" parent="1">
+          <mxGeometry x="270" y="240" width="300" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="cDvTFfkrSQ7d8m-3Oznm-3" value="Light Input System" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="480" y="270" width="80" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="cDvTFfkrSQ7d8m-3Oznm-4" value="Optical Sensor/s" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="280" y="270" width="80" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="cDvTFfkrSQ7d8m-3Oznm-5" value="Controlled Environment" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="355" y="220" width="140" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="cDvTFfkrSQ7d8m-3Oznm-6" value="MCU&amp;nbsp;&lt;div&gt;(STM32L476)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="280" y="100" width="280" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="cDvTFfkrSQ7d8m-3Oznm-7" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;dashed=1;dashPattern=1 2;strokeWidth=1;targetPerimeterSpacing=0;endSize=6;startSize=6;fillStyle=auto;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="480" y="299.83000000000004" as="sourcePoint" />
+            <mxPoint x="360" y="299.83000000000004" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cDvTFfkrSQ7d8m-3Oznm-8" value="I2C" style="endArrow=classic;html=1;rounded=0;startArrow=classic;startFill=1;strokeWidth=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="330" y="270" as="sourcePoint" />
+            <mxPoint x="330" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cDvTFfkrSQ7d8m-3Oznm-9" value="Vcc" style="endArrow=classic;html=1;rounded=0;strokeWidth=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="300" y="160" as="sourcePoint" />
+            <mxPoint x="300" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cDvTFfkrSQ7d8m-3Oznm-10" value="Computer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="660" y="100" width="90" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="cDvTFfkrSQ7d8m-3Oznm-11" value="+5V" style="endArrow=classic;html=1;rounded=0;strokeWidth=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="660" y="120" as="sourcePoint" />
+            <mxPoint x="560" y="119.76" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cDvTFfkrSQ7d8m-3Oznm-12" value="UART" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeWidth=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="560" y="139.76" as="sourcePoint" />
+            <mxPoint x="660" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cDvTFfkrSQ7d8m-3Oznm-13" value="+5V" style="endArrow=classic;html=1;rounded=0;strokeWidth=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="500" y="160" as="sourcePoint" />
+            <mxPoint x="500" y="270" as="targetPoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cDvTFfkrSQ7d8m-3Oznm-14" value="RGB" style="endArrow=classic;html=1;rounded=0;strokeWidth=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="540" y="160" as="sourcePoint" />
+            <mxPoint x="540" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cDvTFfkrSQ7d8m-3Oznm-16" value="Testing Rig" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="355" y="70" width="140" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="cDvTFfkrSQ7d8m-3Oznm-17" value="light" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="391" y="284" width="60" height="10" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

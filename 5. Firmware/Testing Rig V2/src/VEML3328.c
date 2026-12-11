@@ -66,11 +66,13 @@ static uint16_t VEML3328_BuildConfigRegister(VEML3328_Config_t *config);
      /* Power on the device */
      status = VEML3328_PowerOn(handle);
      if (status != HAL_OK) {
+        handle->initialized = false;
+        handle->last_error = status;
          return status;
      }
      
      /* Wait for sensor to stabilize */
-     HAL_Delay(VEML3328_POWER_ON_DELAY);
+     HAL_Delay(VEML3328_GetMeasurementTime(handle) + 50);
      
      return HAL_OK;
  }
@@ -469,7 +471,7 @@ static uint16_t VEML3328_BuildConfigRegister(VEML3328_Config_t *config);
          handle->last_error = status;
          return status;
      }
-     printf("%04X\r\n", device_id);
+    //  printf("%04X\r\n", device_id);
      
      /* Check device ID (only lower byte is valid) */
      if ((device_id & 0xFF) != VEML3328_DEVICE_ID) {
@@ -695,7 +697,7 @@ static uint16_t VEML3328_BuildConfigRegister(VEML3328_Config_t *config);
      data[0] = reg;
      data[1] = value & 0xFF;        /* LSB */
      data[2] = (value >> 8) & 0xFF; /* MSB */
-     printf("about to config\r\n");
+    //  printf("about to config\r\n");
      /* Send data */
      status = HAL_I2C_Master_Transmit(handle->hi2c, VEML3328_WRITE_ADDR, data, 3, VEML3328_I2C_TIMEOUT);
      

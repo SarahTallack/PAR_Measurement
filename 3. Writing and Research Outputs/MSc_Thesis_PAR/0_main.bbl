@@ -1,85 +1,180 @@
 \begin{thebibliography}{xx}
 
 \harvarditem{Arrigo and Thomas}{2004}{arrigoLargeScaleImportance2004}
-Arrigo, K.~R. and Thomas, D.~N.: 2004, Large scale importance of sea ice biology in the {{Southern Ocean}}, {\em Antarctic Science} {\bf 16}(4),~471--486.
+Arrigo, K.~R. and Thomas, D.~N.: 2004, Large scale importance of sea ice
+  biology in the {{Southern Ocean}}, {\em Antarctic Science} {\bf
+  16}(4),~471--486.
 
-\harvarditem[B{\"a}umker et~al.]{B{\"a}umker, Zimmermann, Schierle and Woias}{2021}{baumkerNovelApproachObtain2021}
-B{\"a}umker, E., Zimmermann, D., Schierle, S. and Woias, P.: 2021, A {{Novel Approach}} to {{Obtain PAR}} with a {{Multi-Channel Spectral Microsensor}}, {{Suitable}} for {{Sensor Node Integration}}, {\em Sensors} {\bf 21}(10),~3390.
+\harvarditem{{\em AS7341 Datasheet}}{2018}{AS7341_datasheet}
+{\em AS7341 Datasheet}: 2018.
+\newline\harvardurl{https://files.waveshare.com/upload/f/f9/AS7341.pdf}
 
-\harvarditem[Bidigare et~al.]{Bidigare, Ondrusek, Morrow and Kiefer}{1990}{bidigareInvivoAbsorptionProperties1990}
-Bidigare, R.~R., Ondrusek, M.~E., Morrow, J.~H. and Kiefer, D.~A.: 1990, In-vivo absorption properties of algal pigments, {\em Ocean {{Optics X}}}, Vol. 1302, SPIE, pp.~290--302.
+\harvarditem{{\em AS7343 Datasheet}}{2023}{AS7343_datasheet}
+{\em AS7343 Datasheet}: 2023.
+\newline\harvardurl{https://files.waveshare.com/upload/f/f9/AS7341.pdf}
+
+\harvarditem[B{\"a}umker et~al.]{B{\"a}umker, Zimmermann, Schierle and
+  Woias}{2021}{baumkerNovelApproachObtain2021}
+B{\"a}umker, E., Zimmermann, D., Schierle, S. and Woias, P.: 2021, A {{Novel
+  Approach}} to {{Obtain PAR}} with a {{Multi-Channel Spectral Microsensor}},
+  {{Suitable}} for {{Sensor Node Integration}}, {\em Sensors} {\bf
+  21}(10),~3390.
+
+\harvarditem[Bidigare et~al.]{Bidigare, Ondrusek, Morrow and
+  Kiefer}{1990}{bidigareInvivoAbsorptionProperties1990}
+Bidigare, R.~R., Ondrusek, M.~E., Morrow, J.~H. and Kiefer, D.~A.: 1990,
+  In-vivo absorption properties of algal pigments, {\em Ocean {{Optics X}}},
+  Vol. 1302, SPIE, pp.~290--302.
 
 \harvarditem{Booth}{1976}{boothDesignEvaluationMeasurement1976}
-Booth, C.~R.: 1976, The design and evaluation of a measurement system for photosynthetically active quantum scalar irradiance, {\em Limnology and Oceanography} {\bf 21}(2),~326--336.
+Booth, C.~R.: 1976, The design and evaluation of a measurement system for
+  photosynthetically active quantum scalar irradiance, {\em Limnology and
+  Oceanography} {\bf 21}(2),~326--336.
 
-\harvarditem[Bricaud et~al.]{Bricaud, Claustre, Ras and Oubelkheir}{2004}{bricaudNaturalVariabilityPhytoplanktonic2004}
-Bricaud, A., Claustre, H., Ras, J. and Oubelkheir, K.: 2004, Natural variability of phytoplanktonic absorption in oceanic waters: {{Influence}} of the size structure of algal populations, {\em Journal of Geophysical Research: Oceans} {\bf 109}(C11).
+\harvarditem[Bricaud et~al.]{Bricaud, Claustre, Ras and
+  Oubelkheir}{2004}{bricaudNaturalVariabilityPhytoplanktonic2004}
+Bricaud, A., Claustre, H., Ras, J. and Oubelkheir, K.: 2004, Natural
+  variability of phytoplanktonic absorption in oceanic waters: {{Influence}} of
+  the size structure of algal populations, {\em Journal of Geophysical
+  Research: Oceans} {\bf 109}(C11).
 
-\harvarditem[Caya et~al.]{Caya, Alcantara, Carlos and Cereno}{2018}{cayaPhotosyntheticallyActiveRadiation2018}
-Caya, M. V.~C., Alcantara, J.~T., Carlos, J.~S. and Cereno, S. S.~B.: 2018, Photosynthetically {{Active Radiation}} ({{PAR}}) {{Sensor Using}} an {{Array}} of {{Light Sensors}} with the {{Integration}} of {{Data Logging}} for {{Agricultural Application}}, {\em 2018 3rd {{International Conference}} on {{Computer}} and {{Communication Systems}} ({{ICCCS}})}, pp.~377--381.
+\harvarditem[Caya et~al.]{Caya, Alcantara, Carlos and
+  Cereno}{2018}{cayaPhotosyntheticallyActiveRadiation2018}
+Caya, M. V.~C., Alcantara, J.~T., Carlos, J.~S. and Cereno, S. S.~B.: 2018,
+  Photosynthetically {{Active Radiation}} ({{PAR}}) {{Sensor Using}} an
+  {{Array}} of {{Light Sensors}} with the {{Integration}} of {{Data Logging}}
+  for {{Agricultural Application}}, {\em 2018 3rd {{International Conference}}
+  on {{Computer}} and {{Communication Systems}} ({{ICCCS}})}, pp.~377--381.
 
 \harvarditem{Cetinic}{2021}{cetinicPhytoplanktonOceanOptics2021}
-Cetinic, I.: 2021, Phytoplankton :: {{Ocean Optics Web Book}}, https://www.oceanopticsbook.info/view/optical-constituents-of-the-ocean/phytoplankton.
+Cetinic, I.: 2021, Phytoplankton :: {{Ocean Optics Web Book}},
+  https://www.oceanopticsbook.info/view/optical-constituents-of-the-ocean/phytoplankton.
 
-\harvarditem{Clementson and Wojtasiewicz}{2019}{clementsonDatasetVivoAbsorption2019}
-Clementson, L.~A. and Wojtasiewicz, B.: 2019, Dataset on the in vivo absorption characteristics and pigment composition of various phytoplankton species, {\em Data in Brief} {\bf 25},~104020.
+\harvarditem{Clementson and
+  Wojtasiewicz}{2019}{clementsonDatasetVivoAbsorption2019}
+Clementson, L.~A. and Wojtasiewicz, B.: 2019, Dataset on the in vivo absorption
+  characteristics and pigment composition of various phytoplankton species,
+  {\em Data in Brief} {\bf 25},~104020.
 
-\harvarditem{Deppeler and Davidson}{2017}{deppelerSouthernOceanPhytoplankton2017}
-Deppeler, S.~L. and Davidson, A.~T.: 2017, Southern {{Ocean Phytoplankton}} in a {{Changing Climate}}, {\em Frontiers in Marine Science} {\bf 4}.
+\harvarditem{Deppeler and
+  Davidson}{2017}{deppelerSouthernOceanPhytoplankton2017}
+Deppeler, S.~L. and Davidson, A.~T.: 2017, Southern {{Ocean Phytoplankton}} in
+  a {{Changing Climate}}, {\em Frontiers in Marine Science} {\bf 4}.
 
-\harvarditem{Fielder and Comeau}{2000}{fielderConstructionTestingInexpensive2000}
-Fielder, P. and Comeau, P.~G.: 2000, Construction and testing of an inexpensive {{PAR}} sensor, {\em Working paper (British Columbia. Ministry of Forests. Research Branch)} .
+\harvarditem{Fielder and
+  Comeau}{2000}{fielderConstructionTestingInexpensive2000}
+Fielder, P. and Comeau, P.~G.: 2000, Construction and testing of an inexpensive
+  {{PAR}} sensor, {\em Working paper (British Columbia. Ministry of Forests.
+  Research Branch)} .
 
 \harvarditem{Hague and Vichi}{2021}{hagueSouthernOceanBiogeochemical2021}
-Hague, M. and Vichi, M.: 2021, Southern {{Ocean Biogeochemical Argo}} detect under-ice phytoplankton growth before sea ice retreat, {\em Biogeosciences (Online)} {\bf 18}(1),~25--38.
+Hague, M. and Vichi, M.: 2021, Southern {{Ocean Biogeochemical Argo}} detect
+  under-ice phytoplankton growth before sea ice retreat, {\em Biogeosciences
+  (Online)} {\bf 18}(1),~25--38.
 
-\harvarditem[Karlusich et~al.]{Karlusich, Ibarbalz and Bowler}{2020}{karlusichPhytoplanktonTaraOcean2020}
-Karlusich, J. J.~P., Ibarbalz, F.~M. and Bowler, C.: 2020, Phytoplankton in the {{Tara Ocean}}, {\em Annual Review of Marine Science} {\bf 12}(Volume 12, 2020),~233--265.
+\harvarditem[Karlusich et~al.]{Karlusich, Ibarbalz and
+  Bowler}{2020}{karlusichPhytoplanktonTaraOcean2020}
+Karlusich, J. J.~P., Ibarbalz, F.~M. and Bowler, C.: 2020, Phytoplankton in the
+  {{Tara Ocean}}, {\em Annual Review of Marine Science} {\bf 12}(Volume 12,
+  2020),~233--265.
 
-\harvarditem[Katlein et~al.]{Katlein, Valcic, {Lambert-Girard} and Hoppmann}{2021}{katleinNewInsightsRadiative2021}
-Katlein, C., Valcic, L., {Lambert-Girard}, S. and Hoppmann, M.: 2021, New insights into radiative transfer within sea ice derived from autonomous optical propagation measurements, {\em The Cryosphere} {\bf 15}(1),~183--198.
+\harvarditem[Katlein et~al.]{Katlein, Valcic, {Lambert-Girard} and
+  Hoppmann}{2021}{katleinNewInsightsRadiative2021}
+Katlein, C., Valcic, L., {Lambert-Girard}, S. and Hoppmann, M.: 2021, New
+  insights into radiative transfer within sea ice derived from autonomous
+  optical propagation measurements, {\em The Cryosphere} {\bf 15}(1),~183--198.
 
-\harvarditem[Kennicutt et~al.]{Kennicutt, Bromwich, Liggett, Nj{\aa}stad, Peck, Rintoul, Ritz, Siegert, Aitken, Brooks, Cassano, Chaturvedi, Chen, Dodds, Golledge, Bohec, Leppe, Murray, Nath, Raphael, {Rogan-Finnemore}, Schroeder, Talley, Travouillon, Vaughan, Wang, Weatherwax, Yang and Chown}{2019}{kennicuttSustainedAntarcticResearch2019}
-Kennicutt, M.~C., Bromwich, D., Liggett, D., Nj{\aa}stad, B., Peck, L., Rintoul, S.~R., Ritz, C., Siegert, M.~J., Aitken, A., Brooks, C.~M., Cassano, J., Chaturvedi, S., Chen, D., Dodds, K., Golledge, N.~R., Bohec, C.~L., Leppe, M., Murray, A., Nath, P.~C., Raphael, M.~N., {Rogan-Finnemore}, M., Schroeder, D.~M., Talley, L., Travouillon, T., Vaughan, D.~G., Wang, L., Weatherwax, A.~T., Yang, H. and Chown, S.~L.: 2019, Sustained {{Antarctic Research}}: {{A}} 21st {{Century Imperative}}, {\em One earth (Cambridge, Mass.)} {\bf 1}(1),~95--113.
+\harvarditem[Kennicutt et~al.]{Kennicutt, Bromwich, Liggett, Nj{\aa}stad, Peck,
+  Rintoul, Ritz, Siegert, Aitken, Brooks, Cassano, Chaturvedi, Chen, Dodds,
+  Golledge, Bohec, Leppe, Murray, Nath, Raphael, {Rogan-Finnemore}, Schroeder,
+  Talley, Travouillon, Vaughan, Wang, Weatherwax, Yang and
+  Chown}{2019}{kennicuttSustainedAntarcticResearch2019}
+Kennicutt, M.~C., Bromwich, D., Liggett, D., Nj{\aa}stad, B., Peck, L.,
+  Rintoul, S.~R., Ritz, C., Siegert, M.~J., Aitken, A., Brooks, C.~M., Cassano,
+  J., Chaturvedi, S., Chen, D., Dodds, K., Golledge, N.~R., Bohec, C.~L.,
+  Leppe, M., Murray, A., Nath, P.~C., Raphael, M.~N., {Rogan-Finnemore}, M.,
+  Schroeder, D.~M., Talley, L., Travouillon, T., Vaughan, D.~G., Wang, L.,
+  Weatherwax, A.~T., Yang, H. and Chown, S.~L.: 2019, Sustained {{Antarctic
+  Research}}: {{A}} 21st {{Century Imperative}}, {\em One earth (Cambridge,
+  Mass.)} {\bf 1}(1),~95--113.
 
-\harvarditem[{Leon-Salas} et~al.]{{Leon-Salas}, Rajendran, Vizcardo and {Postigo-Malaga}}{2021}{leon-salasMeasuringPhotosyntheticallyActive2021}
-{Leon-Salas}, W.~D., Rajendran, J., Vizcardo, M.~A. and {Postigo-Malaga}, M.: 2021, Measuring {{Photosynthetically Active Radiation}} with a {{Multi-Channel Integrated Spectral Sensor}}, {\em 2021 {{IEEE International Symposium}} on {{Circuits}} and {{Systems}} ({{ISCAS}})}, pp.~1--5.
+\harvarditem[{Leon-Salas} et~al.]{{Leon-Salas}, Rajendran, Vizcardo and
+  {Postigo-Malaga}}{2021}{leon-salasMeasuringPhotosyntheticallyActive2021}
+{Leon-Salas}, W.~D., Rajendran, J., Vizcardo, M.~A. and {Postigo-Malaga}, M.:
+  2021, Measuring {{Photosynthetically Active Radiation}} with a
+  {{Multi-Channel Integrated Spectral Sensor}}, {\em 2021 {{IEEE International
+  Symposium}} on {{Circuits}} and {{Systems}} ({{ISCAS}})}, pp.~1--5.
 
 \harvarditem{{\em {{LI-COR Environmental}}}}{n.d.}{LICOREnvironmental}
-{\em {{LI-COR Environmental}}}: n.d., https://www.licor.com/products/light/quantum.
+{\em {{LI-COR Environmental}}}: n.d.,
+  https://www.licor.com/products/light/quantum.
 
-\harvarditem[Maksym et~al.]{Maksym, Stammerjohn, Ackley and Massom}{2012}{maksymAntarcticSeaIce2012}
-Maksym, T., Stammerjohn, S.~E., Ackley, S. and Massom, R.: 2012, Antarctic {{Sea Ice}}---: {{A Polar Opposite}}?, {\em Oceanography} {\bf 25}(3),~140--151.
+\harvarditem[Maksym et~al.]{Maksym, Stammerjohn, Ackley and
+  Massom}{2012}{maksymAntarcticSeaIce2012}
+Maksym, T., Stammerjohn, S.~E., Ackley, S. and Massom, R.: 2012, Antarctic
+  {{Sea Ice}}---: {{A Polar Opposite}}?, {\em Oceanography} {\bf
+  25}(3),~140--151.
 
 \harvarditem{Meredith and Brandon}{2017}{meredithOceanographySeaIce2017}
-Meredith, M.~P. and Brandon, M.~A.: 2017, Oceanography and sea ice in the {{Southern Ocean}}, {\em Sea {{Ice}}}, John Wiley \& Sons, Ltd, chapter~8, pp.~216--238.
+Meredith, M.~P. and Brandon, M.~A.: 2017, Oceanography and sea ice in the
+  {{Southern Ocean}}, {\em Sea {{Ice}}}, John Wiley \& Sons, Ltd, chapter~8,
+  pp.~216--238.
 
 \harvarditem{Mims~III}{2003}{mimsiii5YearStudyNew2003}
-Mims~III, F.~M.: 2003, A 5-{{Year Study}} of a {{New Kind}} of {{Photosynthetically Active Radiation Sensor}}, {\em Photochemistry and Photobiology} {\bf 77}(1),~30--33.
+Mims~III, F.~M.: 2003, A 5-{{Year Study}} of a {{New Kind}} of
+  {{Photosynthetically Active Radiation Sensor}}, {\em Photochemistry and
+  Photobiology} {\bf 77}(1),~30--33.
 
 \harvarditem{Parkinson}{2004}{parkinsonSouthernOceanSea2004}
-Parkinson, C.~L.: 2004, Southern {{Ocean}} sea ice and its wider linkages: {{Insights}} revealed from models and observations, {\em Antarctic Science} {\bf 16}(4),~387--400.
+Parkinson, C.~L.: 2004, Southern {{Ocean}} sea ice and its wider linkages:
+  {{Insights}} revealed from models and observations, {\em Antarctic Science}
+  {\bf 16}(4),~387--400.
 
-\harvarditem{{\em Quantum {{Sensors}} - {{PAR Meters}} \textbar{} {{Apogee Instruments}}}}{n.d.}{QuantumSensorsPAR}
-{\em Quantum {{Sensors}} - {{PAR Meters}} \textbar{} {{Apogee Instruments}}}: n.d., https://www.apogeeinstruments.com/quantum/.
+\harvarditem{{\em Quantum {{Sensors}} - {{PAR Meters}} \textbar{} {{Apogee
+  Instruments}}}}{n.d.}{QuantumSensorsPAR}
+{\em Quantum {{Sensors}} - {{PAR Meters}} \textbar{} {{Apogee Instruments}}}:
+  n.d., https://www.apogeeinstruments.com/quantum/.
 
-\harvarditem[Rajendran et~al.]{Rajendran, {Leon-Salas}, Fan, Zhang, Vizcardo and Postigo}{2020}{rajendranDevelopmentLowCostPhotosynthetically2020}
-Rajendran, J., {Leon-Salas}, W.~D., Fan, X., Zhang, Y., Vizcardo, M.~A. and Postigo, M.: 2020, On the {{Development}} of a {{Low-Cost Photosynthetically Active Radiation}} ({{PAR}}) {{Sensor}}, {\em 2020 {{IEEE International Symposium}} on {{Circuits}} and {{Systems}} ({{ISCAS}})}, pp.~1--5.
+\harvarditem[Rajendran et~al.]{Rajendran, {Leon-Salas}, Fan, Zhang, Vizcardo
+  and Postigo}{2020}{rajendranDevelopmentLowCostPhotosynthetically2020}
+Rajendran, J., {Leon-Salas}, W.~D., Fan, X., Zhang, Y., Vizcardo, M.~A. and
+  Postigo, M.: 2020, On the {{Development}} of a {{Low-Cost Photosynthetically
+  Active Radiation}} ({{PAR}}) {{Sensor}}, {\em 2020 {{IEEE International
+  Symposium}} on {{Circuits}} and {{Systems}} ({{ISCAS}})}, pp.~1--5.
 
 \harvarditem{Ross and Sulev}{2000}{rossSourcesErrorsMeasurements2000}
-Ross, J. and Sulev, M.: 2000, Sources of errors in measurements of {{PAR}}, {\em Agricultural and Forest Meteorology} {\bf 100}(2),~103--125.
+Ross, J. and Sulev, M.: 2000, Sources of errors in measurements of {{PAR}},
+  {\em Agricultural and Forest Meteorology} {\bf 100}(2),~103--125.
 
-\harvarditem[Schartm{\"u}ller et~al.]{Schartm{\"u}ller, Anderson, McKee, {Connan-McGinty}, Kopec, Daase, Johnsen and Berge}{2023}{schartmullerDevelopmentCalibrationHigh2023}
-Schartm{\"u}ller, B., Anderson, P., McKee, D., {Connan-McGinty}, S., Kopec, T.~P., Daase, M., Johnsen, G. and Berge, J.: 2023, Development and calibration of a high dynamic range and autonomous ocean-light instrument to measure sub-surface profiles in ice-covered waters, {\em Applied Optics} {\bf 62}(31),~8308--8315.
+\harvarditem[Schartm{\"u}ller et~al.]{Schartm{\"u}ller, Anderson, McKee,
+  {Connan-McGinty}, Kopec, Daase, Johnsen and
+  Berge}{2023}{schartmullerDevelopmentCalibrationHigh2023}
+Schartm{\"u}ller, B., Anderson, P., McKee, D., {Connan-McGinty}, S., Kopec,
+  T.~P., Daase, M., Johnsen, G. and Berge, J.: 2023, Development and
+  calibration of a high dynamic range and autonomous ocean-light instrument to
+  measure sub-surface profiles in ice-covered waters, {\em Applied Optics} {\bf
+  62}(31),~8308--8315.
 
 \harvarditem{Simmonds}{2015}{simmondsComparingContrastingBehaviour2015}
-Simmonds, I.: 2015, Comparing and contrasting the behaviour of {{Arctic}} and {{Antarctic}} sea ice over the 35 year period 1979-2013, {\em Annals of Glaciology} {\bf 56}(69),~18--28.
+Simmonds, I.: 2015, Comparing and contrasting the behaviour of {{Arctic}} and
+  {{Antarctic}} sea ice over the 35 year period 1979-2013, {\em Annals of
+  Glaciology} {\bf 56}(69),~18--28.
 
-\harvarditem{Solutions}{2012}{katlein_sensor_datasheet}
-Solutions, T. A.~O.: 2012, {TCS3472 COLOR LIGHT-TO-DIGITAL CONVERTER with IR FILTER}, {Online}.
+\harvarditem[Tamsitt et~al.]{Tamsitt, Abernathey, Mazloff, Wang and
+  Talley}{2018}{tamsittTransformationDeepWater2018}
+Tamsitt, V., Abernathey, R.~P., Mazloff, M.~R., Wang, J. and Talley, L.~D.:
+  2018, Transformation of {{Deep Water Masses Along Lagrangian Upwelling
+  Pathways}} in the {{Southern Ocean}}, {\em Journal of Geophysical Research:
+  Oceans} {\bf 123}(3),~1994--2017.
+
+\harvarditem{{Texas Advanced Optoelectronic
+  Solutions}}{2012}{katlein_sensor_datasheet}
+{Texas Advanced Optoelectronic Solutions}: 2012, {TCS3472 COLOR
+  LIGHT-TO-DIGITAL CONVERTER with IR FILTER}, Online.
 \newline\harvardurl{https://cdn-shop.adafruit.com/datasheets/TCS34725.pdf}
 
-\harvarditem[Tamsitt et~al.]{Tamsitt, Abernathey, Mazloff, Wang and Talley}{2018}{tamsittTransformationDeepWater2018}
-Tamsitt, V., Abernathey, R.~P., Mazloff, M.~R., Wang, J. and Talley, L.~D.: 2018, Transformation of {{Deep Water Masses Along Lagrangian Upwelling Pathways}} in the {{Southern Ocean}}, {\em Journal of Geophysical Research: Oceans} {\bf 123}(3),~1994--2017.
+\harvarditem{{\em VEML3328 Datasheet}}{2024}{VEML3328_datasheet}
+{\em VEML3328 Datasheet}: 2024.
+\newline\harvardurl{https://www.vishay.com/docs/84968/veml3328.pdf}
 
 \end{thebibliography}

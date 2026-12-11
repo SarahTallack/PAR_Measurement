@@ -1,0 +1,83 @@
+%*********************************************************************
+%	SYSTEM OVERVIEW
+%*********************************************************************
+\documentclass[0_main.tex]{subfiles}
+\begin{document}
+\chapter{System Overview}
+\label{ch:sys_overview}
+
+\section{Introduction}
+\label{sec:sys_overview.intro}
+This chapter presents the overall system developed for the measurement of \acrlong{par} through and under sea-ice. The system is composed of a chain of low-cost optical sensor nodes, a microcontroller unit which interrogates the sensors and forwards the data, and a host computer which logs and processes the measurements. The chapter begins by stating the top-level system requirements, followed by a description of the system architecture, the operating environment and deployment concept, and the signal and data flow through the system. The chapter concludes by linking this system-level description to the detailed design and verification work presented in the chapters that follow.
+
+%---------------------------------------------------------------------
+\section{System Requirements}
+\label{sec:sys_overview.requirements}
+The top-level requirements for the system are derived from the measurement gap identified in Chapter~\ref{ch:lit_review} and the project goal: the development of a cost-effective optical sensor chain for the measurement of \acrlong{par} through and under sea-ice. The following requirements shall be met by the system:
+\begin{enumerate}
+    \item The system shall measure \acrlong{par} at multiple points along a sensor chain deployed through and under sea-ice.
+    \item The system shall support the interrogation of multiple optical sensors over a single communication bus.
+    \item The system shall record timestamped optical and temperature data to a host computer for subsequent processing and analysis.
+    \item The system shall be low in cost, such that the loss of a sensor node during deployment does not constitute a significant financial loss.
+    \item The system shall have a low power consumption suitable for operation in an isolated deployment environment.
+    \item Each sensor node shall provide a temperature measurement alongside the optical measurements.
+\end{enumerate}
+Requirements specific to the individual optical sensors, such as operating temperature range and low-light sensitivity, are stated in Section~\ref{sec:hw_design.sensor_selection}.
+
+%---------------------------------------------------------------------
+\section{System Architecture}
+\label{sec:sys_overview.architecture}
+The system is organised into three functional blocks: the sensor chain, the microcontroller unit, and the host computer. The sensor chain contains the optical sensor nodes and the bus hardware required to address them. The microcontroller unit interrogates the sensors and forwards the readings to the host computer, where the data is logged and processed.
+
+% TODO: export figs/system_overview/par_chain_overview from
+% Diagrams/PAR_Chain_Overview.drawio, then uncomment the figure.
+% \begin{figure}[H]
+%     \centering
+%     \includegraphics[height=6cm]{figs/system_overview/par_chain_overview}
+%     \caption{High-level block diagram of the PAR sensor chain system, showing the sensor chain, microcontroller unit, and host computer.}
+%     \label{fig:sys_overview_block}
+% \end{figure}
+
+\subsection{Sensor Node and Sensor Chain Topology}
+\label{sec:sys_overview.architecture.topology}
+Each sensor node consists of an optical sensor and a temperature sensor populated onto a \acrlong{pcb} of identical dimensions and sensor location. The sensor chain modules each carry three identical optical sensors connected to an \acrlong{i2c} multiplexer, the TCA9548A. The multiplexer has eight downstream channels and a three-bit programmable address, allowing up to eight multiplexers on one bus and thus up to 64 sensors to be addressed from a single \acrlong{i2c} bus.
+
+% TODO: confirm sensor spacing (mm) and typical chain length for the
+% deployment concept before finalising.
+The modules are designed to be connected to one another, maintaining an equal spacing between sensors across the board boundaries. Pull-up resistors on the communication bus are provided with jumpers so that the bus is not loaded by multiple parallel pull-ups as modules are added.
+
+Two chain variants have been developed, one populated with AS7341 sensors and one with VEML3328 sensors, in order to compare the operation of the two sensor types in a chain configuration.
+
+\subsection{Data-Processing Hierarchy}
+\label{sec:sys_overview.architecture.processing}
+The processing load is divided between the sensor nodes, the microcontroller unit, and the host computer. The optical sensors perform the spectral measurement and digitisation on chip, so that the nodes communicate digital values only. The microcontroller unit, an STM32 Nucleo-L476RG development board, addresses the sensors through the multiplexer, assembles the readings into frames, and forwards them over a serial link to the host computer. The host computer runs custom software which logs the incoming data to comma separated value files. All calibration and post-processing, including the extraction of \acrlong{par} values, is performed offline on the host computer.
+
+%---------------------------------------------------------------------
+\section{Operating Environment and Deployment Concept}
+\label{sec:sys_overview.deployment}
+The system is intended for deployment in Antarctic sea-ice, where the sensor chain is deployed through the ice so that the sensors sample the light field from the surface down through the ice and into the water beneath it. Under these conditions the chain shall operate at temperatures down to -10\degree C and shall resolve the low light levels present during the late winter months.
+
+% TODO: expand with the specific deployment scenario (drilling, tethering,
+% recovery) once finalised, and cite the UCT deployment context where relevant.
+Distributed light measurements through sea-ice have previously been achieved with sensor chains in the Arctic \citep{katleinNewInsightsRadiative2021} and with ice-tethered light observatories \citep{schartmullerDevelopmentCalibrationHigh2023}; this system extends the low-cost chain approach to Antarctic deployment. The hazard of instrument loss under sea-ice informs the low-cost requirement stated in Section~\ref{sec:sys_overview.requirements}: the sensors used are low-cost, commercially available components, so that the chain can be treated as partially sacrificial.
+
+%---------------------------------------------------------------------
+\section{Signal and Data Flow}
+\label{sec:sys_overview.dataflow}
+The signal and data flow through the system proceeds as follows. Light incident on the photodiode array of an optical sensor is measured by its spectrally filtered channels and digitised on chip. The resulting channel values are read out over the \acrlong{i2c} bus, with the multiplexer selecting each sensor in turn. The microcontroller unit assembles the readings into frames and transmits them to the host computer over a serial link. The host computer writes the frames to comma separated value files, from which the measurements are subsequently processed into \acrlong{par} values expressed in $\mu$mol m$^{-2}$ s$^{-1}$. The measurement chain is therefore fully digital after the photodiode stage, and no analogue signal conditioning is required between the sensors and the microcontroller unit.
+
+% TODO: add a signal/data flow figure here if desired (light -> photodiode ->
+% I2C -> MCU -> PC), or fold into fig:sys_overview_block.
+
+%---------------------------------------------------------------------
+\section{Design Approach and Chapter Linkage}
+\label{sec:sys_overview.linkage}
+The system-level description given in this chapter is developed in detail in the chapters that follow. Chapter~\ref{ch:hw_design} presents the design of the system hardware, firmware, and testing rig, including the sensor selection and the sensor chain \acrlong{pcb} design. Chapter~\ref{ch:sensor_verification} describes the verification and characterisation of the sensors and the system. The results of this work are presented and discussed in the chapters following those.
+
+%---------------------------------------------------------------------
+\section{Summary}
+\label{sec:sys_overview.summary}
+This chapter has presented the system developed for low-cost \acrlong{par} measurement through and under sea-ice. The top-level system requirements have been stated, and the system architecture has been described in terms of its three functional blocks: the sensor chain, the microcontroller unit, and the host computer. The deployment concept and the signal and data flow through the system have been described, providing the context for the detailed design and verification work presented in the following chapters.
+
+\end{document}
+%*********************************************************************

@@ -278,6 +278,90 @@ parent={},%
 %
 }%
 
+\glsdefs@newdocentry{i2c}%
+{%
+name={\acronymfont {\glsentryshort {i2c}}},%
+sort={I2C},%
+type={main},%
+first={I2C},%
+firstplural={I2Cs},%
+text={I2C},%
+plural={I2Cs},%
+description={Inter-Integrated Circuit},%
+descriptionplural={Inter-Integrated Circuit},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Inter-Integrated Circuit},%
+longplural={Inter-Integrated Circuits},%
+short={I2C},%
+shortplural={I2Cs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{mcu}%
+{%
+name={\acronymfont {\glsentryshort {mcu}}},%
+sort={MCU},%
+type={main},%
+first={MCU},%
+firstplural={MCUs},%
+text={MCU},%
+plural={MCUs},%
+description={Microcontroller Unit},%
+descriptionplural={Microcontroller Unit},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Microcontroller Unit},%
+longplural={Microcontroller Units},%
+short={MCU},%
+shortplural={MCUs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{uart}%
+{%
+name={\acronymfont {\glsentryshort {uart}}},%
+sort={UART},%
+type={main},%
+first={UART},%
+firstplural={UARTs},%
+text={UART},%
+plural={UARTs},%
+description={Universal Asynchronous Receiver-Transmitter},%
+descriptionplural={Universal Asynchronous Receiver-Transmitter},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Universal Asynchronous Receiver-Transmitter},%
+longplural={Universal Asynchronous Receiver-Transmitters},%
+short={UART},%
+shortplural={UARTs},%
+counter={page},%
+parent={},%
+%
+}%
+
 \glsdefs@newdocentry{frazil}%
 {%
 name={frazil ice},%
@@ -343,8 +427,8 @@ first={sea ice extent},%
 firstplural={sea ice extents},%
 text={sea ice extent},%
 plural={sea ice extents},%
-description={ area of the ocean where at least 15\% of the surface is frozen \cite {sie}},%
-descriptionplural={ area of the ocean where at least 15\% of the surface is frozen \cite {sie}},%
+description={ area of the ocean where at least 15\% of the surface is frozen},%
+descriptionplural={ area of the ocean where at least 15\% of the surface is frozen},%
 symbol={\relax },%
 symbolplural={\relax },%
 user1={},%

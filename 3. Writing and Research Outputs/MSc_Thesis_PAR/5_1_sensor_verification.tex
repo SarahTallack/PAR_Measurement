@@ -1,0 +1,104 @@
+%*********************************************************************
+%	EXPERIMENTS
+%*********************************************************************
+\documentclass[0_main.tex]{subfiles}
+\begin{document}
+\chapter{Sensor Verification and Characterisation}
+\label{ch:sensor_verification}
+%---------------------------------------------------------------------
+
+Before a sensor can be selected for the sensor chain, it is important to understand the characteristics and behaviour of the sensor. This chapter will detail the approach taken to characterising the chosen optical sensors, and the sensors used for comparison.
+
+%---------------------------------------------------------------------
+\section{Characteristics of Interest}
+\label{sec:characteristics_of_interest}
+
+The following sensor characteristics are of interest for the sensor verification. These parameters will allow for a comparison between the sensors, and will allow for a better understanding of the sensor's behaviour. 
+
+\begin{enumerate}
+    \item \textbf{Angular Response}: The sensor's response to light incident at different angles, across both axes of rotation.
+    \item \textbf{Inter-sensor Similarity}: The similarity of the response of different sensors of the same type, when exposed to the same light source.
+    % SUGGESTED: consider "Inter-sensor Variability" or "Repeatability" for precision.
+    \item \textbf{Distance Response}: The sensor's response to light at different distances from the light source.
+    \item \textbf{Spectral Output}: The sensor's output when exposed to different light sources, and how this compares to the 'golden standard' spectral sensor.
+    \item \textbf{PAR Value Extraction}: Using the sensor's output to extract a PAR value, using a commercial PAR sensor.
+    % SUGGESTED: rename to "PAR Value Derivation" or move to a "Modelling" section, since it is a derivation rather than a characteristic.
+\end{enumerate}
+
+All of the data for these tests were collected using the testing rig described in \autoref{ch:rig}. The testing rig allows for repeatable and reliable experiments, while also allowing for the sensors to be optically isolated from ambient light. %Other variables that may affect the sensor's output, such as temperature, were not explicitly 
+% NOTE: the commented-out sentence about other variables (e.g. temperature) - either develop into a short paragraph on controlled variables or delete the comment.
+
+%---------------------------------------------------------------------
+\section{Angular Response}
+\label{sec:angular_response}
+
+For this test, a 3D printed mount was designed to hold the sensor. The mount was designed to keep the sensor at the centre of rotation, while also allowing for the sensor to be rotated so that both axes of rotation could be characterised. The mount allows rotation between -90\degree and 90\degree, in 10\degree increments, with 0\degree being the sensor facing directly towards the light source.
+% NOTE: add measurement protocol here (readings per angle, averaging, normalisation, number of repeats).
+
+As the eventual goal of this project is to deploy a chain of sensors through sea-ice, it is important to understand the angular response of the sensor. The sensors under consideration will likely be deployed vertically, with the light source above the sensor. As such, the angular response of the sensor will be important to understand, as it will affect the sensor's output when deployed in the field.
+
+%---------------------------------------------------------------------
+\section{Inter-sensor Similarity}
+\label{sec:inter_sensor_similarity}
+
+The sensor chain being deployed through sea ice will not only allow an understanding of how the PAR value changes through sea-ice, but also how different bands within the PAR range are attenuated through sea-ice. To get data that can be effectively compared, it is important to understand how similar the sensor's output is when exposed to the same light source. 
+
+If the sensors have very similar outputs, then only one calibration will be required for the entire sensor chain. However, if the sensor outputs vary greatly between sensors, then each individual sensor will need to be calibrated, which will increase the labour required to deploy the sensor chain.
+
+%---------------------------------------------------------------------
+\section{Distance Response}
+\label{sec:distance_response}
+
+% TODO: describe procedure (distances tested, increments, expected inverse-square behaviour) and how light intensity was controlled/normalised.
+
+%---------------------------------------------------------------------
+\section{Spectral Output}
+\label{sec:spectral_output}
+
+The sensors selected for characterisation make use of narrow-band filters along with photodiode arrays to obtain information on the spectra and light intensity. These produce limited data points (<10) across the visible spectrum and their accuracy is limited by filter accuracy. These sensors can be used to gain an understanding of the spectral profile of the incident light, however a golden standard is required to effectively compare the accuracy of the sensors.
+
+\subsection{Golden Standard Sensor - B\&W TEK SpectraRad}
+
+\begin{figure} [H]
+    \centering
+    \includegraphics[height=4cm]{figs/sens_verification/spectrad.png}
+    \caption{\textbf{Image showing the B\&W TEK SpectraRad}, taken from} %datasheet citation}
+    % SUGGESTED: complete caption, e.g. "\caption{\textbf{Image showing the B\&W TEK SpectraRad}, taken from \citep{spectrarad_datasheet}.}"
+    \label{fig:spectrarad}
+\end{figure}
+
+The SpectraRad is a spectral irradiance meter. Access to this sensor was provided by Sea Technology Services. It uses a CCD array coupled with an optical cosine corrector, as shown in \autoref{fig:spectrarad}. It produces hundreds of datapoints across the visible spectrum, with a spectral resolution of up to 1.5nm being achievable. %add citation for spectrarad datasheet
+% TODO add citation for the SpectraRad datasheet.
+
+%---------------------------------------------------------------------
+\section{PAR Value Extraction}
+\label{sec:par_value_extraction}
+
+To be able to get PAR values from the selected sensors, data needs to be collected using a commercial/industrial PAR sensor. The PAR sensor was obtained from STS, specifically the Biospherical Instruments QSP2150 sensor. This sensor is a single-channel radiometer, specifically designed for underwater applications.
+
+% NOTE: The new sensor (QSP2150) was used when obtaining the wider intensity range data. The other PAR sensor used was the Biospherical Instruments QSL2100 (used at STS).
+
+% TODO add figure image figs/sens_verification/qsp2150.png before re-enabling (file not present in figs/).
+% \begin{figure} [H]
+%     \centering
+%     \includegraphics[height=4cm]{figs/sens_verification/qsp2150.png}
+%     \caption{\textbf{Image showing the BSI QSP2150 sensor}, taken from} %datasheet citation}
+%     % SUGGESTED: complete caption, e.g. "\caption{\textbf{Image showing the BSI QSP2150 sensor}, taken from \citep{qsp2150_datasheet}.}"
+%     \label{fig:qsp2150}
+% \end{figure}
+
+\subsection{Considerations for modelling PAR from sensor outputs}
+PAR, expressed as PPFD  is the photon flux density within the 400-700 nm range, where each wavelength contributes equally. It can be expressed as the integral of the continuous photon flux density, $E(\lambda)$:
+
+\[ PAR_{PPFD} = \int_{400}^{700} E(\lambda)\,d\lambda \] ($\lambda$ in nm).
+
+The multi-channel spectral sensors act as discrete samplers, which allows the PAR value to be expressed as a numerical sum.
+
+\[ PAR_{PPFD} \approx \sum_{i = 1}^{n} w_i \cdot S_i \]
+
+where $S_i$ represents the $i^{th}$ raw output value, $w_i$ the bandwidth/spectral weight of channel $i$, and $n$ is the number of channels
+
+Each channel of the optical sensors has an optical filter to limit the bandwidth of light being measured. However, these filters can still allow light outside of these bandwidths to activate the sensor channel. This can be called spectral leakage. 
+
+\end{document}
+%*********************************************************************

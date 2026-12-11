@@ -76,7 +76,11 @@ PUTCHAR_PROTOTYPE
 /* Private variables ---------------------------------------------------------*/
 
 /* USER CODE BEGIN PV */
+uint8_t AS7341_ATIME_options[] = {5, 11, 29, 59, 59, 119, 149, 74, 149, 19};
+uint16_t AS7341_ASTEP_options[] = {599, 299, 599, 299, 599, 299, 1199, 2399, 2399, 17999};
 
+uint8_t veml3328_int_time[] = {0x00, 0x01, 0x02, 0x03};
+volatile uint8_t start_flag = 0;
 /* Variables for HAL_UART_RxCpltCallback */
 uint8_t received_byte;
 uint8_t rx_buffer[RX_BUFFER_SIZE];
@@ -98,8 +102,8 @@ HAL_StatusTypeDef status;
 
 AS7341_Config_t AS7341_config = {
   .mode = eSpm,
-  .gain = AS7341_CFG1_AGAIN_16X,
-  .integration_time = 239,  // ~100ms with ASTEP=599
+  .gain = AS7341_CFG1_AGAIN_1X,
+  .integration_time = 239,  // ~400ms with ASTEP=599
   .integration_steps = 599,
   .smux_config = 0,
   .interrupt_enable = 0
@@ -109,7 +113,7 @@ AS7341_SpectralData_t AS7341_spectral_data;
 AS7343_Config_t AS7343_config = {
   .integration_time_selector = 239,
   .integration_step_size = 999,
-  .analog_gain = AS7343_GAIN_16X,
+  .analog_gain = AS7343_GAIN_1X,
   .auto_smux_mode = AS7343_SMUX_MODE_18CH,
   .flicker_detection_enable = false,
   .wait_time = 0,
@@ -187,22 +191,126 @@ int main(void)
   MX_I2C1_Init();
   /* USER CODE BEGIN 2 */
   HAL_UART_Receive_IT(&huart2, &received_byte, 1);
-  RGB(0,255,0,10,0,0);
+  // RGB(0,255,0,10,0,0);
 
   SH1106_Init (); // initialise the display 
   SH1106_GotoXY (12,10); // goto 10, 10 
   SH1106_Puts ("TESTING", &Font_11x18, 1);
   SH1106_GotoXY (12, 30); 
-  SH1106_Puts ("RIG ._.", &Font_11x18, 1); 
+  SH1106_Puts ("RIG ^_^", &Font_11x18, 1); 
   SH1106_UpdateScreen(); // update screen
 
+  // scan_i2c_bus(&hi2c2);
+  // TCA9548A_Init(&tca9548a, &hi2c2, TCA9548A_ADDR_100);
 
+  // Example_ChannelScanning();
+
+  // TCA9548A_Init(&tca9548a, &hi2c2, TCA9548A_ADDR_011);
+  // Example_ChannelScanning();
   TCA9548A_Init(&tca9548a, &hi2c2, TCA9548A_ADDR_000);
-  TCA9548A_SelectChannel(&tca9548a, TCA9548A_CHANNEL_7);
-  // TCA9548A_SelectChannel(&tca9548a, TCA9548A_CHANNEL_0);
+  // Example_ChannelScanning();
+  // TCA9548A_SelectChannel(&tca9548a, TCA9548A_CHANNEL_7);
 
+  // TCA9548A_SelectChannel(&tca9548a, TCA9548A_CHANNEL_0);
+  // if (VEML3328_Init(&veml3328, &hi2c2) != HAL_OK) 
+  // {
+  //     printf("Error: Failed to initialize VEML3328!\r\n");
+  // }
+  // if (VEML3328_Configure(&veml3328, &veml3328_config) != HAL_OK){
+  //   printf("Error: Could not configure VEML3328\r\n");
+  // }
+
+
+  // TCA9548A_SelectChannel(&tca9548a, TCA9548A_CHANNEL_1);
+  // if (VEML3328_Init(&veml3328, &hi2c2) != HAL_OK) 
+  // {
+  //     printf("Error: Failed to initialize VEML3328!\r\n");
+  // }
+  // if (VEML3328_Configure(&veml3328, &veml3328_config) != HAL_OK){
+  //   printf("Error: Could not configure VEML3328\r\n");
+  // }
+
+  // TCA9548A_SelectChannel(&tca9548a, TCA9548A_CHANNEL_2);
+  // if (VEML3328_Init(&veml3328, &hi2c2) != HAL_OK) 
+  // {
+  //     printf("Error: Failed to initialize VEML3328!\r\n");
+  // }
+  // if (VEML3328_Configure(&veml3328, &veml3328_config) != HAL_OK){
+  //   printf("Error: Could not configure VEML3328\r\n");
+  // }
+
+  // TCA9548A_Init(&tca9548a, &hi2c2, TCA9548A_ADDR_011);
+
+
+  // TCA9548A_Init(&tca9548a, &hi2c2, TCA9548A_ADDR_000);
+
+  // Example_ChannelScanning();
+
+  // TCA9548A_Init(&tca9548a, &hi2c2, TCA9548A_ADDR_100);
+  // Example_ChannelScanning();
+
+  // TCA9548A_SelectChannel(&tca9548a, TCA9548A_CHANNEL_0);
+  // if (VEML3328_Init(&veml3328, &hi2c2) != HAL_OK) 
+  // {
+  //     printf("Error: Failed to initialize VEML3328!\r\n");
+  // }
+  // if (VEML3328_Configure(&veml3328, &veml3328_config) != HAL_OK){
+  //   printf("Error: Could not configure VEML3328\r\n");
+  // }
+
+
+  // TCA9548A_SelectChannel(&tca9548a, TCA9548A_CHANNEL_1);
+  // if (VEML3328_Init(&veml3328, &hi2c2) != HAL_OK) 
+  // {
+  //     printf("Error: Failed to initialize VEML3328!\r\n");
+  // }
+  // if (VEML3328_Configure(&veml3328, &veml3328_config) != HAL_OK){
+  //   printf("Error: Could not configure VEML3328\r\n");
+  // }
+
+  // TCA9548A_SelectChannel(&tca9548a, TCA9548A_CHANNEL_2);
+  // if (VEML3328_Init(&veml3328, &hi2c2) != HAL_OK) 
+  // {
+  //     printf("Error: Failed to initialize VEML3328!\r\n");
+  // }
+  // if (VEML3328_Configure(&veml3328, &veml3328_config) != HAL_OK){
+  //   printf("Error: Could not configure VEML3328\r\n");
+  // }
+
+  TCA9548A_SelectChannel(&tca9548a, TCA9548A_CHANNEL_0);
+  status = AS7341_ConfigureDevice(&AS7341_config);
+  AS7341_gain = pow(2, AS7341_config.gain-1);
+  if (status != HAL_OK) {
+      printf("Failed to configure AS7341 (Error: %d)\r\n", status);
+  }
+
+
+
+  // status = AS7341_ConfigureDevice(&AS7341_config);
+  // AS7341_gain = pow(2, AS7341_config.gain-1);
+  // if (status != HAL_OK) {
+  //     printf("Failed to configure AS7341 (Error: %d)\r\n", status);
+  // }
+  // else{
+  //   printf("AS7341 configured\r\n");
+  // }
+
+  // TCA9548A_SelectChannel(&tca9548a, TCA9548A_CHANNEL_1);
+  // status = AS7341_ConfigureDevice(&AS7341_config);
+  // AS7341_gain = pow(2, AS7341_config.gain-1);
+  // if (status != HAL_OK) {
+  //     printf("Failed to configure AS7341 (Error: %d)\r\n", status);
+  // }
   
+  // TCA9548A_SelectChannel(&tca9548a, TCA9548A_CHANNEL_2);
+  // status = AS7341_ConfigureDevice(&AS7341_config);
+  // AS7341_gain = pow(2, AS7341_config.gain-1);
+  // if (status != HAL_OK) {
+  //     printf("Failed to configure AS7341 (Error: %d)\r\n", status);
+  // }
+  // TCA9548A_SelectChannel(&tca9548a, TCA9548A_CHANNEL_0);
   
+  // don't think this is used but don't want to delete
   // VEML6040_SetConfiguration(&hi2c1, VEML6040_IT_320MS | VEML6040_AF_AUTO | VEML6040_SD_ENABLE);
 	  
 
@@ -210,6 +318,9 @@ int main(void)
   // AS7341_gain = pow(2, AS7341_config.gain-1);
   // if (status != HAL_OK) {
   //     printf("Failed to configure AS7341 (Error: %d)\r\n", status);
+  // }
+  // else {
+  //   printf("AS7341 Configured :)");
   // }
   
 
@@ -220,25 +331,26 @@ int main(void)
 
 
 
-  if (VEML3328_Init(&veml3328, &hi2c2) != HAL_OK) 
-  {
-      printf("Error: Failed to initialize VEML3328!\r\n");
-  }
-  if (VEML3328_Configure(&veml3328, &veml3328_config) != HAL_OK){
-    printf("Error: Could not configure VEML3328\r\n");
-  }
-  VEML_Gain = pow(2, veml3328.config.gain);
-  VEML_DGain = pow(2, veml3328.config.digital_gain);
+  // if (VEML3328_Init(&veml3328, &hi2c2) != HAL_OK) 
+  // {
+  //     printf("Error: Failed to initialize VEML3328!\r\n");
+  // }
+  // if (VEML3328_Configure(&veml3328, &veml3328_config) != HAL_OK){
+  //   printf("Error: Could not configure VEML3328\r\n");
+  // }
+  // VEML_Gain = pow(2, veml3328.config.gain);
+  // VEML_DGain = pow(2, veml3328.config.digital_gain);
 
 
-
-  // Example_ChannelScanning();
+  // TCA9548A_SelectChannel(&tca9548a, TCA9548A_CHANNEL_0);
+  // TCA9548A_SelectChannel(&tca9548a, TCA9548A_CHANNEL_0);
   // Initialize INA226 with 0.1Ω shunt resistor
   // if (INA226_Init(&ina226, &hi2c1, INA226_I2C_ADDR_DEFAULT, 75.0f) == INA226_OK) {
   //   // Calibrate for 1A maximum current
   //   INA226_Calibrate(&ina226, 0.002f);
   // }
-  printf("configured\r\n");
+  // printf("configured\r\n");
+  
 
   /* USER CODE END 2 */
   
@@ -255,7 +367,7 @@ int main(void)
 
     // VEML_data = VEML_GetData(&hi2c1);
 		// printf("%d,%d,%d,%d,%ld\r\n", VEML_data.r, VEML_data.g, VEML_data.b, VEML_data.w, VEML6040_IT_320MS);
-
+    // Example_ChannelScanning();
     // AS7341_ReadAllChannels(&AS7341_spectral_data);
     // printf("%d,%d,%d,%d,%d,%d,%d,%d,%d,%d,%d,%d,%d\r\n", 
     //         AS7341_spectral_data.f1, 
@@ -271,6 +383,34 @@ int main(void)
     //         AS7341_config.integration_time,
     //         AS7341_config.integration_steps,
     //         AS7341_gain);
+
+    while (start_flag == 1){
+      for (int j = 0; j <= 9 && start_flag == 1; j++){
+        AS7341_config.integration_time = AS7341_ATIME_options[j];
+        AS7341_config.integration_steps = AS7341_ASTEP_options[j];
+        AS7341_ConfigureDevice(&AS7341_config);
+        for (int i = 0; i < 5 && start_flag == 1; i++){
+          AS7341_ReadAllChannels(&AS7341_spectral_data);
+          printf("%d,%d,%d,%d,%d,%d,%d,%d,%d,%d,%d,%d,%d,%d\r\n", 
+                  AS7341_spectral_data.f1, 
+                  AS7341_spectral_data.f2, 
+                  AS7341_spectral_data.f3, 
+                  AS7341_spectral_data.f4, 
+                  AS7341_spectral_data.f5,
+                  AS7341_spectral_data.f6, 
+                  AS7341_spectral_data.f7, 
+                  AS7341_spectral_data.f8, 
+                  AS7341_spectral_data.clear, 
+                  AS7341_spectral_data.nir,
+                  AS7341_config.integration_time,
+                  AS7341_config.integration_steps,
+                  AS7341_gain,
+                  tca9548a.channel_state);
+        }
+      }
+      start_flag = 0;
+    }    
+    
     
     // AS7343_StartMeasurement();
     // if (AS7343_WaitForData(1000)!= HAL_OK){
@@ -299,22 +439,45 @@ int main(void)
     //         AS7343_config.integration_step_size,
     //         AS7343_gain);
 
-    // printf("hello");
+    while (start_flag == 1){
+      for (int j = 0; j <= 3 && start_flag == 1; j++){
+        veml3328_config.integration_time = veml3328_int_time[j];
+        VEML3328_Configure(&veml3328, &veml3328_config);
+        HAL_Delay(1000);
+        for (int i = 0; i < 10 && start_flag == 1; i++){
+          if (VEML3328_ReadAllChannels(&veml3328, &VEML3328_data) == HAL_OK) 
+          {
+            printf("%d,%d,%d,%d,%d,%d,%d,%d,%d\r\n", 
+              VEML3328_data.red, 
+              VEML3328_data.green, 
+              VEML3328_data.blue, 
+              VEML3328_data.clear,
+              VEML3328_data.ir,
+              veml3328.config.integration_time,
+              VEML_Gain,
+              VEML_DGain,
+              tca9548a.channel_state);
+              HAL_Delay(100);
+          }
+        }
+      }
+      start_flag = 0;
+    } 
+    // if (VEML3328_ReadAllChannels(&veml3328, &VEML3328_data) == HAL_OK) 
+    //   {
+    //     printf("%d,%d,%d,%d,%d,%d,%d,%d,%d\r\n", 
+    //       VEML3328_data.red, 
+    //       VEML3328_data.green, 
+    //       VEML3328_data.blue, 
+    //       VEML3328_data.clear,
+    //       VEML3328_data.ir,
+    //       veml3328.config.integration_time,
+    //       VEML_Gain,
+    //       VEML_DGain,
+    //       tca9548a.channel_state);
+    //       HAL_Delay(100);
+    //   }
 
-    if (VEML3328_ReadAllChannels(&veml3328, &VEML3328_data) == HAL_OK) 
-    {
-      printf("%d,%d,%d,%d,%d,%d,%d,%d\r\n", 
-        VEML3328_data.red, 
-        VEML3328_data.green, 
-        VEML3328_data.blue, 
-        VEML3328_data.clear,
-        VEML3328_data.ir,
-        veml3328.config.integration_time,
-        VEML_Gain,
-        VEML_DGain);
-    }
-  
-             
     HAL_Delay(100);
     /* USER CODE BEGIN 3 */
   }
@@ -371,20 +534,78 @@ void SystemClock_Config(void)
 }
 
 /* USER CODE BEGIN 4 */
+
 void HAL_UART_RxCpltCallback(UART_HandleTypeDef *huart)
 {
     if (huart->Instance == USART2)  // Check if the interrupt is for USART2
-    {    
+    {
       // Store the received byte in the buffer
       rx_buffer[rx_index++] = received_byte;
 
       // Check for end of message (newline) or buffer overflow
       if (received_byte == '\n' || rx_index >= RX_BUFFER_SIZE)
       {
-          // Process the complete message here
+          // Make sure the buffer is a valid C string (needed if it filled up)
+          rx_buffer[rx_index < RX_BUFFER_SIZE ? rx_index : RX_BUFFER_SIZE - 1] = '\0';
+
           printf("\n\r");
-          sscanf((char *)rx_buffer, "%d,%d,%d,%d,%d,%d", &r, &g, &b, &brightness, &mode, &pos);
-          RGB(r, g, b, brightness, mode, pos);
+
+          if (strncmp((char *)rx_buffer, "START", 5) == 0)
+          {
+              // START command received
+              start_flag = 1;
+          }
+          else if (strncmp((char *)rx_buffer, "STOP", 4) == 0)
+          {
+              // STOP command received
+              start_flag = 0;
+          }
+          else if (strncmp((char *)rx_buffer, "CH", 2) == 0)
+          {
+              // Channel selection command
+              switch (rx_buffer[2])
+              {
+                case '0':
+                  TCA9548A_SelectChannel(&tca9548a, TCA9548A_CHANNEL_0);
+                  break;
+
+                case '1':
+                  TCA9548A_SelectChannel(&tca9548a, TCA9548A_CHANNEL_1);
+                  break;
+
+                case '2':
+                  TCA9548A_SelectChannel(&tca9548a, TCA9548A_CHANNEL_2);
+                  break;
+
+                case '3':
+                  TCA9548A_SelectChannel(&tca9548a, TCA9548A_CHANNEL_3);
+                  break;
+
+                case '4':
+                  TCA9548A_SelectChannel(&tca9548a, TCA9548A_CHANNEL_4);
+                  break;
+
+                case '5':
+                  TCA9548A_SelectChannel(&tca9548a, TCA9548A_CHANNEL_5);
+                  break;
+
+                case '6':
+                  TCA9548A_SelectChannel(&tca9548a, TCA9548A_CHANNEL_6);
+                  break;
+
+                case '7':
+                  TCA9548A_SelectChannel(&tca9548a, TCA9548A_CHANNEL_7);
+                  break;
+              }
+            
+          }
+          else
+          {
+              // Normal RGB command
+              sscanf((char *)rx_buffer, "%d,%d,%d,%d,%d,%d", &r, &g, &b, &brightness, &mode, &pos);
+              RGB(r, g, b, brightness, mode, pos);
+          }
+
           // Reset the buffer index for the next message
           rx_index = 0;
           memset(rx_buffer, 0, RX_BUFFER_SIZE);
@@ -411,6 +632,7 @@ void scan_i2c_bus(I2C_HandleTypeDef *hi2c) {
         if (result == HAL_OK) {
             printf("Device found at 0x%02X\r\n", i);
         }
+        HAL_Delay(10);
     }
 
     printf("Scan complete.\r\n");
@@ -420,8 +642,6 @@ void Example_ChannelScanning(void)
 {
     TCA9548A_Status_t status;
     TCA9548A_ChannelScanResult_t results[8];
-    
-    printf("=== Example 2: Channel Scanning ===\r\n");
     
     /* Scan all channels for I2C devices */
     printf("Scanning all channels for I2C devices...\r\n");

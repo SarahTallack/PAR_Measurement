@@ -1,0 +1,115 @@
+INTER-SENSOR VARIABILITY STUDY - SUMMARY ANALYSIS
+Sensors: AS7341 (6 units: 000_0/1/2, 011_0/1/2) and VEML3328 (6 units: 000_0/1/2, 100_0/1/2)
+Data: 264 processed _mean files (22 light inputs x 12 units) plus raw repeat readings
+Source: Inter_sensor_variability.ipynb (8. Data Processing/Scripts)
+===============================================================================
+
+1. DATA QUALITY
+---------------
+- All 264 _mean files pass integrity checks: no 99999 sentinel values, no NaNs,
+  no negative readings (0 flagged).
+- Long tables: AS7341 13,200 rows (10 ADC settings per file), VEML3328 2,640 rows
+  (4 ADC settings per file). Zero readings occur legitimately (e.g. blue channel
+  under IR light) and are excluded from means, as agreed.
+- AS7341 settings below 125 ms excluded from comparisons (7,920 rows dropped;
+  4 settings remain, 500-1000 ms range).
+
+2. EFFECT OF ADC SETTINGS (ADC test)
+------------------------------------
+- Variance decomposition (log response, three-way ANOVA): the light input
+  dominates everything - 94-99% of the variance in every channel. ADC setting
+  contributes 0-2% (largest: VEML3328 NIR at ~2%), unit identity 0-1.5%
+  (largest: AS7341 Ch8 at 1.5%), residual (interactions + noise) at most 4%.
+  Conclusion: the choice of ADC setting has little effect on the comparisons;
+  the 125 ms exclusion is sufficient and finer filtering is unnecessary.
+- Discrepancy flagging (25% deviation from the leave-one-out median of the
+  series): AS7341 - 32 series flagged (86 outlier settings, 6 zero readings);
+  VEML3328 - 133 series flagged (186 outliers, 126 zero readings). Most flags
+  sit in low-signal combos where a 25% band is tight; the VEML3328 zero
+  readings cluster in specific unit/channel combinations (e.g. unit 000_0 under
+  IR light) and look like channel faults rather than random noise.
+
+3. INTER-SENSOR VARIABILITY (ISV test)
+--------------------------------------
+- Spectral response across units: within each sensor type the six units agree
+  closely in spectral shape (normalised profiles overlay tightly for every
+  light input). Unit-to-unit differences are mostly in overall sensitivity,
+  not shape.
+- Box plots per wavelength (spread across units): median absolute deviation
+  from the group mean is 6-13% for AS7341 and 7-17% for VEML3328 across all
+  channel x input combinations; worst individual cases reach ~50-80%.
+- Statistical tests (one-way ANOVA, permutation p-values, per channel and
+  input on per-setting normalised responses): unit differences are
+  statistically detectable in most combos - AS7341 202/220 tests and VEML3328
+  64/110 tests at p<0.05. No test survives Bonferroni correction, but this is
+  partly a resolution limit of the permutation count (min p ~ 0.0005 vs
+  threshold 0.0002), so the honest reading is: small but widespread unit
+  differences, consistent with the box plots.
+
+4. UNIT RANKING AND CALIBRATION
+-------------------------------
+- Consistency ranking (median |deviation| from the group mean over all combos):
+  AS7341: 000_0 (6.2%), 000_1 (6.2%), 000_2 (7.9%), 011_2 (8.0%), 011_0 (9.7%),
+          011_1 (12.9%)
+  VEML3328: 000_1 (7.3%), 100_2 (7.6%), 000_0 (8.3%), 100_1 (8.7%),
+            100_0 (13.5%), 000_2 (16.8%)
+- No batch/address pattern: the 000/011 (AS7341) and 000/100 (VEML3328) groups
+  interleave in the ranking - differences are unit-to-unit, not group-level.
+- Calibration factors (multiplier bringing each unit to the group mean) are
+  mostly within +/-10%; the worst deviations concentrate in low-signal combos.
+
+5. MEASUREMENT NOISE VS UNIT DIFFERENCES
+----------------------------------------
+- VEML3328 raw repeats (10 per setting): median CV 0.02-0.03% per channel -
+  instrument noise is negligible.
+- AS7341 raw repeats (5 per setting): the repeats are literally identical
+  values in 10,659 of 13,200 rows, so the raw files cannot separate instrument
+  noise from logging behaviour. The across-setting spread (section 2) is the
+  usable noise proxy for AS7341 instead.
+- Either way, the unit-to-unit spread (6-17% median) is 2-3 orders of magnitude
+  larger than measurement noise (~0.03%): the ISV spread is genuine unit
+  difference, not noise.
+
+6. SOURCE INTENSITY BEHAVIOUR
+-----------------------------
+- Response vs intensity token (1/4/7/10, resistor-bank positions - 1 brightest,
+  10 dimmest) is a clean power law with negative slope, as expected:
+  AS7341 slopes -0.37 to -0.66 (r2 0.82-1.00), VEML3328 -0.35 to -0.66
+  (r2 0.87-1.00). All channels of a given light input share nearly the same
+  slope, so the bank behaves consistently across the spectrum. IR has only two
+  positions (1, 10) so its slope is a two-point estimate.
+
+7. CHANNEL RATIOS AS LIGHT FINGERPRINTS
+---------------------------------------
+- Ratios are intensity-invariant (stable across 1/4/7/10) and separate the
+  light sources cleanly:
+  VEML3328 Red/Blue (median across units, intensity 10):
+      BLUE 0.05-0.07 | GREEN ~0.3 | COOL_WHITE 0.8-0.9 | WARM_WHITE ~2.2 |
+      RED 26-43
+  AS7341 Ch7/Ch2 (630/445 nm, median across units, intensity 10):
+      BLUE 0.05 | GREEN 2.9 | COOL_WHITE 1.3 | WARM_WHITE 5.7 | RED 106
+- Warm vs cool white separate on both sensors; red vs blue is unambiguous on
+  both. Units agree within a few percent in ratio space - ratios are therefore
+  usable without per-unit calibration, which makes them attractive for light
+  identification in deployment.
+
+8. CONCLUSIONS
+--------------
+1. The units of each sensor type are consistent: shape of the spectral response
+   agrees tightly; sensitivity varies 6-17% (median) unit to unit.
+2. That spread is real (statistically detectable in most combos) and much
+   larger than measurement noise; if absolute readings matter, apply the
+   per-channel calibration factors from section 4 (or use channel ratios,
+   which sidestep the issue entirely).
+3. ADC settings in the retained range (>=125 ms for AS7341; all VEML3328
+   settings) do not materially change the output - comparisons across settings
+   are safe.
+4. Channel ratios (Red/Blue, Ch7/Ch2) are intensity-invariant light
+   fingerprints and work on both sensors - the strongest candidate for light
+   type identification regardless of brightness.
+5. Outstanding items: VEML3328 zero readings under IR on specific units look
+   like channel faults worth a hardware check; AS7341 raw repeats are
+   uninformative for noise estimation (identical logged values).
+
+Data outputs: 8. Data Processing/Tables/<sensor>/{adc,isv,ana}/
+Figures: 8. Data Processing/Figures/<sensor>/{adc,isv,ana}/

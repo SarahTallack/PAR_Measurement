@@ -1,0 +1,97 @@
+\documentclass{report}
+
+\usepackage{amsmath, amsthm, amssymb} % Core maths packages
+\usepackage{bm}                       % Bold maths symbols
+%---------------------------------------------------------------------
+%	PACKAGES
+%---------------------------------------------------------------------
+% Font and Encoding Setup
+%---------------------------------------------------------------------
+\usepackage[T1]{fontenc}                  % Font encoding
+\usepackage{fix-cm}                       % Can set font size
+\usepackage{courier}                      % Courier font
+\usepackage{mathptmx}                     % Times New Roman font
+\usepackage{cmbright}                     % CM Bright fonts
+\usepackage{textcomp}                     % Extra symbols
+\usepackage[defaultfam,tabular,lining]{montserrat} 
+\renewcommand*\oldstylenums[1]{{\fontfamily{Montserrat-TOsF}\selectfont #1}}
+\normalfont 							% in case the EC fonts aren't available
+%---------------------------------------------------------------------
+% Page Layout and Geometry
+%---------------------------------------------------------------------
+\usepackage[
+    margin=1.5cm,
+    % showframe=true,
+]{geometry}       % Set page margins
+\usepackage{multicol}                     % Multiple columns
+\usepackage{layout}                       % Interface to elements of page layout
+\setlength{\columnsep}{0.5cm}             % Space between columns
+%---------------------------------------------------------------------
+% Graphics and Colors 
+%---------------------------------------------------------------------
+\usepackage{graphicx}                     % Include graphics
+\usepackage{wrapfig}                      % Wrap text around figures
+\usepackage{float}                        % Improved interface for floating objects
+\usepackage[usenames,dvipsnames,table]{xcolor}  % Extended color support
+\definecolor{light-gray}{gray}{0.9}       % Define light gray color
+%---------------------------------------------------------------------
+% TikZ and Diagrams
+%---------------------------------------------------------------------
+\usepackage{tikz}                         % Creating graphics programmatically
+\usetikzlibrary{positioning} 
+%---------------------------------------------------------------------
+% Tables and Boxes
+%---------------------------------------------------------------------
+\usepackage{array}                        % Extending array and tabular environments
+\usepackage{multirow}                     % Multi-row cells in tables
+\usepackage{mdframed}                     % Framed environments like boxes
+\usepackage[most]{tcolorbox}              % Colored boxes
+\newcolumntype{M}[1]{>{\centering\arraybackslash}m{#1}}  % New column type for tables
+
+\begin{document}
+
+Unsimplified Equation
+\[Y = \overline{ \overline{\overline{(A + \overline{B})} \cdot C} \oplus B }\]
+
+Simplification
+de Morgan's Law
+\[Y = \overline{ \overline{(\overline{A} \cdot B) \cdot C} \oplus B }\]
+Expand xor
+\[Y = \overline{ \overline{\overline{(\overline{A} \cdot B \cdot C)}} \cdot B +\overline{(\overline{A} \cdot B \cdot C)}\cdot \overline{B}}\] 
+
+\[Y = \overline{ (\overline{A} \cdot B \cdot C) \cdot B + (A + \overline{B} + \overline{C}) \cdot \overline{B}}\]
+
+\[Y = \overline{ \overline{A} \cdot B \cdot C + A \cdot \overline{B} + \overline{B} \cdot \overline{B} + \overline{B} \cdot \overline{C}}\] 
+
+\[Y = \overline{ \overline{A} \cdot B \cdot C + \overline{B}( A + 1 + \overline{C})}\] 
+\[Y = \overline{ \overline{A} \cdot B \cdot C + \overline{B}}\] 
+
+de Morgans's Law
+\[Y = \overline{ \overline{A} \cdot B \cdot C }\cdot \overline{\overline{B}}\] 
+
+de Morgan's Law
+\[Y = (\overline{\overline{A}} + \overline{B} + \overline{C}) \cdot B\] 
+\[Y = A \cdot B + \overline{B}\cdot B + B \cdot \overline{C}\] 
+
+Final answer
+\[Y = A \cdot B + B \cdot \overline{C} \] or \[Y = B\cdot (A + \overline{C}) \]
+
+
+
+\begin{table}[H]
+  \centering
+  \renewcommand{\arraystretch}{2}
+  \begin{tabular}{|M{0.5cm}|M{0.5cm}|M{0.5cm}|M{0.5cm}|M{0.5cm}|M{0.5cm}|M{0.5cm}|M{0.5cm}|M{0.5cm}|M{0.5cm}|M{0.5cm}|M{0.5cm}|M{0.5cm}|M{0.5cm}|M{0.5cm}|M{0.5cm}|M{0.5cm}|M{0.5cm}|}
+    \hline
+    \textbf{Bit} & 15 & 14 & 13 & 12 & 11 & 10 & 9 & 8 & 7 & 6 & 5 & 4 & 3 & 2 & 1 & 0 \\
+    \hline
+    \textbf{X}   &  0 &  0 &  0 &  0 &  1 &  1 & 0 & 0 & 0 & 0 & 0 & 1 & 1 & 0 & 0 & 0 \\
+    \hline
+    \textbf{Y}   &  0 &  0 &  0 &  0 &  0 &  1 & 0 & 0 & 0 & 0 & 1 & 1 & 0 & 0 & 1 & 1 \\
+    \hline
+    \textbf{Z}   &  0 &  0 &  0 &  1 &  0 &  0 & 0 & 0 & 0 & 1 & 0 & 0 & 1 & 0 & 1 & 1 \\
+    \hline
+  \end{tabular}
+\end{table}
+
+\end{document}
